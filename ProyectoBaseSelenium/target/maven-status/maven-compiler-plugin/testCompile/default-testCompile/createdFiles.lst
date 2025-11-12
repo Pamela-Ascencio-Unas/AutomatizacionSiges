@@ -1,0 +1,7 @@
+page\CotizacionPage.class
+stepDefinition\LoginStepDefinition.class
+stepDefinition\cotizacion\CotizacionStepDefinition.class
+stepDefinition\login\LoginInvalidoStepDefinition.class
+hooks\Hooks.class
+runner\TestRunner.class
+page\LoginPage.class

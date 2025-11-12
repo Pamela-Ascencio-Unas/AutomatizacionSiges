@@ -1,0 +1,889 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="runner.TestRunner" time="301.732" tests="24" errors="20" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="21"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="E:\CALIDAD\ProyectoBaseSelenium\target\test-classes;E:\CALIDAD\ProyectoBaseSelenium\target\classes;C:\Users\user\.m2\repository\org\seleniumhq\selenium\selenium-java\4.23.0\selenium-java-4.23.0.jar;C:\Users\user\.m2\repository\org\seleniumhq\selenium\selenium-api\4.23.0\selenium-api-4.23.0.jar;C:\Users\user\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.23.0\selenium-chrome-driver-4.23.0.jar;C:\Users\user\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar;C:\Users\user\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.23.0\selenium-chromium-driver-4.23.0.jar;C:\Users\user\.m2\repository\org\seleniumhq\selenium\selenium-json\4.23.0\selenium-json-4.23.0.jar;C:\Users\user\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.23.0\selenium-manager-4.23.0.jar;C:\Users\user\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v125\4.23.0\selenium-devtools-v125-4.23.0.jar;C:\Users\user\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v126\4.23.0\selenium-devtools-v126-4.23.0.jar;C:\Users\user\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v127\4.23.0\selenium-devtools-v127-4.23.0.jar;C:\Users\user\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v85\4.23.0\selenium-devtools-v85-4.23.0.jar;C:\Users\user\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.23.0\selenium-edge-driver-4.23.0.jar;C:\Users\user\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.23.0\selenium-firefox-driver-4.23.0.jar;C:\Users\user\.m2\repository\org\seleniumhq\selenium\selenium-http\4.23.0\selenium-http-4.23.0.jar;C:\Users\user\.m2\repository\dev\failsafe\failsafe\3.3.2\failsafe-3.3.2.jar;C:\Users\user\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.23.0\selenium-ie-driver-4.23.0.jar;C:\Users\user\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.23.0\selenium-remote-driver-4.23.0.jar;C:\Users\user\.m2\repository\com\google\guava\guava\33.2.1-jre\guava-33.2.1-jre.jar;C:\Users\user\.m2\repository\com\google\guava\failureaccess\1.0.2\failureaccess-1.0.2.jar;C:\Users\user\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\user\.m2\repository\com\google\code\findbugs\jsr305\3.0.2\jsr305-3.0.2.jar;C:\Users\user\.m2\repository\org\checkerframework\checker-qual\3.42.0\checker-qual-3.42.0.jar;C:\Users\user\.m2\repository\com\google\j2objc\j2objc-annotations\3.0.0\j2objc-annotations-3.0.0.jar;C:\Users\user\.m2\repository\io\opentelemetry\semconv\opentelemetry-semconv\1.25.0-alpha\opentelemetry-semconv-1.25.0-alpha.jar;C:\Users\user\.m2\repository\io\opentelemetry\opentelemetry-api\1.40.0\opentelemetry-api-1.40.0.jar;C:\Users\user\.m2\repository\io\opentelemetry\opentelemetry-context\1.40.0\opentelemetry-context-1.40.0.jar;C:\Users\user\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.40.0\opentelemetry-exporter-logging-1.40.0.jar;C:\Users\user\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.40.0\opentelemetry-sdk-common-1.40.0.jar;C:\Users\user\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.40.0\opentelemetry-sdk-extension-autoconfigure-spi-1.40.0.jar;C:\Users\user\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.40.0\opentelemetry-sdk-extension-autoconfigure-1.40.0.jar;C:\Users\user\.m2\repository\io\opentelemetry\opentelemetry-api-incubator\1.40.0-alpha\opentelemetry-api-incubator-1.40.0-alpha.jar;C:\Users\user\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.40.0\opentelemetry-sdk-trace-1.40.0.jar;C:\Users\user\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.40.0\opentelemetry-sdk-1.40.0.jar;C:\Users\user\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.40.0\opentelemetry-sdk-metrics-1.40.0.jar;C:\Users\user\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.40.0\opentelemetry-sdk-logs-1.40.0.jar;C:\Users\user\.m2\repository\net\bytebuddy\byte-buddy\1.14.18\byte-buddy-1.14.18.jar;C:\Users\user\.m2\repository\org\seleniumhq\selenium\selenium-os\4.23.0\selenium-os-4.23.0.jar;C:\Users\user\.m2\repository\org\apache\commons\commons-exec\1.4.0\commons-exec-1.4.0.jar;C:\Users\user\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.23.0\selenium-safari-driver-4.23.0.jar;C:\Users\user\.m2\repository\org\seleniumhq\selenium\selenium-support\4.23.0\selenium-support-4.23.0.jar;C:\Users\user\.m2\repository\io\cucumber\cucumber-java\7.18.0\cucumber-java-7.18.0.jar;C:\Users\user\.m2\repository\io\cucumber\cucumber-core\7.18.0\cucumber-core-7.18.0.jar;C:\Users\user\.m2\repository\io\cucumber\cucumber-gherkin\7.18.0\cucumber-gherkin-7.18.0.jar;C:\Users\user\.m2\repository\io\cucumber\cucumber-gherkin-messages\7.18.0\cucumber-gherkin-messages-7.18.0.jar;C:\Users\user\.m2\repository\io\cucumber\gherkin\28.0.0\gherkin-28.0.0.jar;C:\Users\user\.m2\repository\io\cucumber\messages\24.1.0\messages-24.1.0.jar;C:\Users\user\.m2\repository\io\cucumber\testng-xml-formatter\0.1.0\testng-xml-formatter-0.1.0.jar;C:\Users\user\.m2\repository\io\cucumber\query\12.2.0\query-12.2.0.jar;C:\Users\user\.m2\repository\io\cucumber\tag-expressions\6.1.0\tag-expressions-6.1.0.jar;C:\Users\user\.m2\repository\io\cucumber\cucumber-expressions\17.1.0\cucumber-expressions-17.1.0.jar;C:\Users\user\.m2\repository\io\cucumber\datatable\7.18.0\datatable-7.18.0.jar;C:\Users\user\.m2\repository\io\cucumber\cucumber-plugin\7.18.0\cucumber-plugin-7.18.0.jar;C:\Users\user\.m2\repository\io\cucumber\docstring\7.18.0\docstring-7.18.0.jar;C:\Users\user\.m2\repository\io\cucumber\html-formatter\21.3.1\html-formatter-21.3.1.jar;C:\Users\user\.m2\repository\io\cucumber\junit-xml-formatter\0.4.0\junit-xml-formatter-0.4.0.jar;C:\Users\user\.m2\repository\io\cucumber\ci-environment\10.0.1\ci-environment-10.0.1.jar;C:\Users\user\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\user\.m2\repository\io\cucumber\cucumber-junit\7.18.0\cucumber-junit-7.18.0.jar;C:\Users\user\.m2\repository\io\github\bonigarcia\webdrivermanager\5.9.2\webdrivermanager-5.9.2.jar;C:\Users\user\.m2\repository\org\slf4j\slf4j-api\2.0.13\slf4j-api-2.0.13.jar;C:\Users\user\.m2\repository\com\google\code\gson\gson\2.11.0\gson-2.11.0.jar;C:\Users\user\.m2\repository\com\google\errorprone\error_prone_annotations\2.27.0\error_prone_annotations-2.27.0.jar;C:\Users\user\.m2\repository\com\github\docker-java\docker-java\3.4.0\docker-java-3.4.0.jar;C:\Users\user\.m2\repository\com\github\docker-java\docker-java-core\3.4.0\docker-java-core-3.4.0.jar;C:\Users\user\.m2\repository\com\github\docker-java\docker-java-api\3.4.0\docker-java-api-3.4.0.jar;C:\Users\user\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.10.3\jackson-annotations-2.10.3.jar;C:\Users\user\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.10.3\jackson-databind-2.10.3.jar;C:\Users\user\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.10.3\jackson-core-2.10.3.jar;C:\Users\user\.m2\repository\org\slf4j\jcl-over-slf4j\1.7.30\jcl-over-slf4j-1.7.30.jar;C:\Users\user\.m2\repository\com\github\docker-java\docker-java-transport-httpclient5\3.4.0\docker-java-transport-httpclient5-3.4.0.jar;C:\Users\user\.m2\repository\com\github\docker-java\docker-java-transport\3.4.0\docker-java-transport-3.4.0.jar;C:\Users\user\.m2\repository\net\java\dev\jna\jna\5.13.0\jna-5.13.0.jar;C:\Users\user\.m2\repository\org\brotli\dec\0.1.2\dec-0.1.2.jar;C:\Users\user\.m2\repository\org\apache\commons\commons-lang3\3.15.0\commons-lang3-3.15.0.jar;C:\Users\user\.m2\repository\org\apache\commons\commons-compress\1.26.2\commons-compress-1.26.2.jar;C:\Users\user\.m2\repository\commons-codec\commons-codec\1.17.0\commons-codec-1.17.0.jar;C:\Users\user\.m2\repository\commons-io\commons-io\2.16.1\commons-io-2.16.1.jar;C:\Users\user\.m2\repository\org\apache\httpcomponents\client5\httpclient5\5.2.1\httpclient5-5.2.1.jar;C:\Users\user\.m2\repository\org\apache\httpcomponents\core5\httpcore5\5.2\httpcore5-5.2.jar;C:\Users\user\.m2\repository\org\apache\httpcomponents\core5\httpcore5-h2\5.2\httpcore5-h2-5.2.jar;C:\Users\user\.m2\repository\junit\junit\4.13.2\junit-4.13.2.jar;C:\Users\user\.m2\repository\org\hamcrest\hamcrest-core\1.3\hamcrest-core-1.3.jar;"/>
+    <property name="java.vm.vendor" value="Eclipse Adoptium"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://adoptium.net/"/>
+    <property name="user.timezone" value="America/Lima"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="21"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="PE"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Eclipse Adoptium\jdk-21.0.7.6-hotspot\bin"/>
+    <property name="sun.java.command" value="C:\Users\user\AppData\Local\Temp\surefire6292648232730899057\surefirebooter-20251106011957988_3.jar C:\Users\user\AppData\Local\Temp\surefire6292648232730899057 2025-11-06T01-19-57_861-jvmRun1 surefire-20251106011957988_1tmp surefire_0-20251106011957988_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="E:\CALIDAD\ProyectoBaseSelenium\target\test-classes;E:\CALIDAD\ProyectoBaseSelenium\target\classes;C:\Users\user\.m2\repository\org\seleniumhq\selenium\selenium-java\4.23.0\selenium-java-4.23.0.jar;C:\Users\user\.m2\repository\org\seleniumhq\selenium\selenium-api\4.23.0\selenium-api-4.23.0.jar;C:\Users\user\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.23.0\selenium-chrome-driver-4.23.0.jar;C:\Users\user\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar;C:\Users\user\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.23.0\selenium-chromium-driver-4.23.0.jar;C:\Users\user\.m2\repository\org\seleniumhq\selenium\selenium-json\4.23.0\selenium-json-4.23.0.jar;C:\Users\user\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.23.0\selenium-manager-4.23.0.jar;C:\Users\user\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v125\4.23.0\selenium-devtools-v125-4.23.0.jar;C:\Users\user\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v126\4.23.0\selenium-devtools-v126-4.23.0.jar;C:\Users\user\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v127\4.23.0\selenium-devtools-v127-4.23.0.jar;C:\Users\user\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v85\4.23.0\selenium-devtools-v85-4.23.0.jar;C:\Users\user\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.23.0\selenium-edge-driver-4.23.0.jar;C:\Users\user\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.23.0\selenium-firefox-driver-4.23.0.jar;C:\Users\user\.m2\repository\org\seleniumhq\selenium\selenium-http\4.23.0\selenium-http-4.23.0.jar;C:\Users\user\.m2\repository\dev\failsafe\failsafe\3.3.2\failsafe-3.3.2.jar;C:\Users\user\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.23.0\selenium-ie-driver-4.23.0.jar;C:\Users\user\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.23.0\selenium-remote-driver-4.23.0.jar;C:\Users\user\.m2\repository\com\google\guava\guava\33.2.1-jre\guava-33.2.1-jre.jar;C:\Users\user\.m2\repository\com\google\guava\failureaccess\1.0.2\failureaccess-1.0.2.jar;C:\Users\user\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\user\.m2\repository\com\google\code\findbugs\jsr305\3.0.2\jsr305-3.0.2.jar;C:\Users\user\.m2\repository\org\checkerframework\checker-qual\3.42.0\checker-qual-3.42.0.jar;C:\Users\user\.m2\repository\com\google\j2objc\j2objc-annotations\3.0.0\j2objc-annotations-3.0.0.jar;C:\Users\user\.m2\repository\io\opentelemetry\semconv\opentelemetry-semconv\1.25.0-alpha\opentelemetry-semconv-1.25.0-alpha.jar;C:\Users\user\.m2\repository\io\opentelemetry\opentelemetry-api\1.40.0\opentelemetry-api-1.40.0.jar;C:\Users\user\.m2\repository\io\opentelemetry\opentelemetry-context\1.40.0\opentelemetry-context-1.40.0.jar;C:\Users\user\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.40.0\opentelemetry-exporter-logging-1.40.0.jar;C:\Users\user\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.40.0\opentelemetry-sdk-common-1.40.0.jar;C:\Users\user\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.40.0\opentelemetry-sdk-extension-autoconfigure-spi-1.40.0.jar;C:\Users\user\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.40.0\opentelemetry-sdk-extension-autoconfigure-1.40.0.jar;C:\Users\user\.m2\repository\io\opentelemetry\opentelemetry-api-incubator\1.40.0-alpha\opentelemetry-api-incubator-1.40.0-alpha.jar;C:\Users\user\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.40.0\opentelemetry-sdk-trace-1.40.0.jar;C:\Users\user\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.40.0\opentelemetry-sdk-1.40.0.jar;C:\Users\user\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.40.0\opentelemetry-sdk-metrics-1.40.0.jar;C:\Users\user\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.40.0\opentelemetry-sdk-logs-1.40.0.jar;C:\Users\user\.m2\repository\net\bytebuddy\byte-buddy\1.14.18\byte-buddy-1.14.18.jar;C:\Users\user\.m2\repository\org\seleniumhq\selenium\selenium-os\4.23.0\selenium-os-4.23.0.jar;C:\Users\user\.m2\repository\org\apache\commons\commons-exec\1.4.0\commons-exec-1.4.0.jar;C:\Users\user\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.23.0\selenium-safari-driver-4.23.0.jar;C:\Users\user\.m2\repository\org\seleniumhq\selenium\selenium-support\4.23.0\selenium-support-4.23.0.jar;C:\Users\user\.m2\repository\io\cucumber\cucumber-java\7.18.0\cucumber-java-7.18.0.jar;C:\Users\user\.m2\repository\io\cucumber\cucumber-core\7.18.0\cucumber-core-7.18.0.jar;C:\Users\user\.m2\repository\io\cucumber\cucumber-gherkin\7.18.0\cucumber-gherkin-7.18.0.jar;C:\Users\user\.m2\repository\io\cucumber\cucumber-gherkin-messages\7.18.0\cucumber-gherkin-messages-7.18.0.jar;C:\Users\user\.m2\repository\io\cucumber\gherkin\28.0.0\gherkin-28.0.0.jar;C:\Users\user\.m2\repository\io\cucumber\messages\24.1.0\messages-24.1.0.jar;C:\Users\user\.m2\repository\io\cucumber\testng-xml-formatter\0.1.0\testng-xml-formatter-0.1.0.jar;C:\Users\user\.m2\repository\io\cucumber\query\12.2.0\query-12.2.0.jar;C:\Users\user\.m2\repository\io\cucumber\tag-expressions\6.1.0\tag-expressions-6.1.0.jar;C:\Users\user\.m2\repository\io\cucumber\cucumber-expressions\17.1.0\cucumber-expressions-17.1.0.jar;C:\Users\user\.m2\repository\io\cucumber\datatable\7.18.0\datatable-7.18.0.jar;C:\Users\user\.m2\repository\io\cucumber\cucumber-plugin\7.18.0\cucumber-plugin-7.18.0.jar;C:\Users\user\.m2\repository\io\cucumber\docstring\7.18.0\docstring-7.18.0.jar;C:\Users\user\.m2\repository\io\cucumber\html-formatter\21.3.1\html-formatter-21.3.1.jar;C:\Users\user\.m2\repository\io\cucumber\junit-xml-formatter\0.4.0\junit-xml-formatter-0.4.0.jar;C:\Users\user\.m2\repository\io\cucumber\ci-environment\10.0.1\ci-environment-10.0.1.jar;C:\Users\user\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\user\.m2\repository\io\cucumber\cucumber-junit\7.18.0\cucumber-junit-7.18.0.jar;C:\Users\user\.m2\repository\io\github\bonigarcia\webdrivermanager\5.9.2\webdrivermanager-5.9.2.jar;C:\Users\user\.m2\repository\org\slf4j\slf4j-api\2.0.13\slf4j-api-2.0.13.jar;C:\Users\user\.m2\repository\com\google\code\gson\gson\2.11.0\gson-2.11.0.jar;C:\Users\user\.m2\repository\com\google\errorprone\error_prone_annotations\2.27.0\error_prone_annotations-2.27.0.jar;C:\Users\user\.m2\repository\com\github\docker-java\docker-java\3.4.0\docker-java-3.4.0.jar;C:\Users\user\.m2\repository\com\github\docker-java\docker-java-core\3.4.0\docker-java-core-3.4.0.jar;C:\Users\user\.m2\repository\com\github\docker-java\docker-java-api\3.4.0\docker-java-api-3.4.0.jar;C:\Users\user\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.10.3\jackson-annotations-2.10.3.jar;C:\Users\user\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.10.3\jackson-databind-2.10.3.jar;C:\Users\user\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.10.3\jackson-core-2.10.3.jar;C:\Users\user\.m2\repository\org\slf4j\jcl-over-slf4j\1.7.30\jcl-over-slf4j-1.7.30.jar;C:\Users\user\.m2\repository\com\github\docker-java\docker-java-transport-httpclient5\3.4.0\docker-java-transport-httpclient5-3.4.0.jar;C:\Users\user\.m2\repository\com\github\docker-java\docker-java-transport\3.4.0\docker-java-transport-3.4.0.jar;C:\Users\user\.m2\repository\net\java\dev\jna\jna\5.13.0\jna-5.13.0.jar;C:\Users\user\.m2\repository\org\brotli\dec\0.1.2\dec-0.1.2.jar;C:\Users\user\.m2\repository\org\apache\commons\commons-lang3\3.15.0\commons-lang3-3.15.0.jar;C:\Users\user\.m2\repository\org\apache\commons\commons-compress\1.26.2\commons-compress-1.26.2.jar;C:\Users\user\.m2\repository\commons-codec\commons-codec\1.17.0\commons-codec-1.17.0.jar;C:\Users\user\.m2\repository\commons-io\commons-io\2.16.1\commons-io-2.16.1.jar;C:\Users\user\.m2\repository\org\apache\httpcomponents\client5\httpclient5\5.2.1\httpclient5-5.2.1.jar;C:\Users\user\.m2\repository\org\apache\httpcomponents\core5\httpcore5\5.2\httpcore5-5.2.jar;C:\Users\user\.m2\repository\org\apache\httpcomponents\core5\httpcore5-h2\5.2\httpcore5-h2-5.2.jar;C:\Users\user\.m2\repository\junit\junit\4.13.2\junit-4.13.2.jar;C:\Users\user\.m2\repository\org\hamcrest\hamcrest-core\1.3\hamcrest-core-1.3.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\user"/>
+    <property name="user.language" value="es"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2025-04-15"/>
+    <property name="java.home" value="C:\Program Files\Eclipse Adoptium\jdk-21.0.7.6-hotspot"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="E:\CALIDAD\ProyectoBaseSelenium"/>
+    <property name="java.vm.compressedOopsMode" value="32-bit"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\user\AppData\Local\Temp\surefire6292648232730899057\surefirebooter-20251106011957988_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="21.0.7+6-LTS"/>
+    <property name="user.name" value="user"/>
+    <property name="stdout.encoding" value="Cp1252"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="java.vendor.version" value="Temurin-21.0.7+6"/>
+    <property name="localRepository" value="C:\Users\user\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://github.com/adoptium/adoptium-support/issues"/>
+    <property name="java.io.tmpdir" value="C:\Users\user\AppData\Local\Temp\"/>
+    <property name="java.version" value="21.0.7"/>
+    <property name="user.dir" value="E:\CALIDAD\ProyectoBaseSelenium"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Eclipse Adoptium\jdk-21.0.7.6-hotspot\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\CommonExtensions\Microsoft\TestWindow;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\CommonExtensions\Microsoft\TeamFoundation\Team Explorer;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\MSBuild\Current\bin\Roslyn;C:\Program Files (x86)\Microsoft SDKs\Windows\v10.0A\bin\NETFX 4.8 Tools\;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\CommonExtensions\Microsoft\FSharp\Tools;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Team Tools\DiagnosticsHub\Collector;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\Extensions\Microsoft\CodeCoverage.Console;C:\Program Files (x86)\Windows Kits\10\bin\10.0.26100.0\\x86;C:\Program Files (x86)\Windows Kits\10\bin\\x86;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\\MSBuild\Current\Bin\amd64;C:\Windows\Microsoft.NET\Framework\v4.0.30319;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\Tools\;C:\Program Files\Eclipse Adoptium\jdk-21.0.7.6-hotspot\bin;C:\Users\user\AppData\Local\Programs\Python\Python313\Scripts\;C:\Users\user\AppData\Local\Programs\Python\Python313\;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files (x86)\Microsoft SQL Server\160\Tools\Binn\;C:\Program Files\Microsoft SQL Server\160\Tools\Binn\;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\;C:\Program Files\Microsoft SQL Server\160\DTS\Binn\;C:\Program Files\Git\cmd;C:\Program Files\Docker\Docker\resources\bin;C:\xampp\php;C:\composer;C:\Program Files\nodejs\;C:\ProgramData\chocolatey\bin;c:\Users\user\AppData\Local\Programs\cursor\resources\app\bin;C:\Program Files\dotnet\;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\Program Files\apache-maven-3.9.11\bin;C:\Users\user\.cargo\bin;C:\Users\user\AppData\Local\Microsoft\WindowsApps;C:\Users\user\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\user\AppData\Roaming\Composer\vendor\bin;C:\Users\user\AppData\Roaming\npm;C:\Program Files\nodejs\;C:\Users\user\AppData\Local\Programs\cursor\resources\app\bin;C:\Users\user\.dotnet\tools;C:\Users\user\Downloads\sonar-scanner-10.4.1.124928-net-framework;C:\Program Files\apache-maven-3.9.11\bin;;C:\Program Files\Microsoft Visual Studio\2022\Enterprise\Common7\IDE\VC\Linux\bin\ConnectionManagerExe;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="Cp1252"/>
+    <property name="java.vendor" value="Eclipse Adoptium"/>
+    <property name="java.vm.version" value="21.0.7+6-LTS"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="65.0"/>
+  </properties>
+  <testcase name="Crear una nueva cotización sin agregar productos" classname="Registro y gestión de cotizaciones en SIGES" time="43.863">
+    <error message="Expected condition failed: waiting for element to be clickable: By.xpath: //span[normalize-space()=&apos;Cotización&apos;] (tried for 40 second(s) with 500 milliseconds interval)&#10;Build info: version: &apos;4.23.0&apos;, revision: &apos;4df0a231af&apos;&#10;System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.7&apos;&#10;Driver info: org.openqa.selenium.chrome.ChromeDriver&#10;Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 141.0.7390.123, chrome: {chromedriverVersion: 141.0.7390.122 (b477534e7e1..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61706}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61706/devtoo..., se:cdpVersion: 141.0.7390.123, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}&#10;Session ID: b4aec3889e271d13b4f24464677e4e9c" type="org.openqa.selenium.TimeoutException"><![CDATA[org.openqa.selenium.TimeoutException: 
+Expected condition failed: waiting for element to be clickable: By.xpath: //span[normalize-space()='Cotización'] (tried for 40 second(s) with 500 milliseconds interval)
+Build info: version: '4.23.0', revision: '4df0a231af'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 141.0.7390.123, chrome: {chromedriverVersion: 141.0.7390.122 (b477534e7e1..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61706}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61706/devtoo..., se:cdpVersion: 141.0.7390.123, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: b4aec3889e271d13b4f24464677e4e9c
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at page.CotizacionPage.irAModuloCotizacion(CotizacionPage.java:21)
+	at stepDefinition.cotizacion.CotizacionStepDefinition.accederModuloCotizacion(CotizacionStepDefinition.java:32)
+	at ✽.accede al modulo de Cotizacion(file:///E:/CALIDAD/ProyectoBaseSelenium/src/test/resources/feature/Cotizacion/registrarcotizacion.feature:9)
+]]></error>
+    <system-out><![CDATA[
+@TestOk @Cotizacion001
+Scenario: Crear una nueva cotización sin agregar productos                                  # src/test/resources/feature/Cotizacion/registrarcotizacion.feature:12
+✅ Usuario ya autenticado en SIGES.
+  Given que el usuario inicia sesion correctamente en SIGES                                 # stepDefinition.cotizacion.CotizacionStepDefinition.usuarioIniciaSesion()
+✅ Centro seleccionado: CA PRINCIPAL
+  And selecciona el centro "CA PRINCIPAL"                                                   # stepDefinition.cotizacion.CotizacionStepDefinition.seleccionarCentro(java.lang.String)
+  And accede al modulo de Cotizacion                                                        # stepDefinition.cotizacion.CotizacionStepDefinition.accederModuloCotizacion()
+      org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: By.xpath: //span[normalize-space()='Cotización'] (tried for 40 second(s) with 500 milliseconds interval)
+Build info: version: '4.23.0', revision: '4df0a231af'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 141.0.7390.123, chrome: {chromedriverVersion: 141.0.7390.122 (b477534e7e1..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61706}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61706/devtoo..., se:cdpVersion: 141.0.7390.123, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: b4aec3889e271d13b4f24464677e4e9c
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at page.CotizacionPage.irAModuloCotizacion(CotizacionPage.java:21)
+	at stepDefinition.cotizacion.CotizacionStepDefinition.accederModuloCotizacion(CotizacionStepDefinition.java:32)
+	at ✽.accede al modulo de Cotizacion(file:///E:/CALIDAD/ProyectoBaseSelenium/src/test/resources/feature/Cotizacion/registrarcotizacion.feature:9)
+
+  When el usuario hace clic en "Nueva Cotización"                                           # stepDefinition.cotizacion.CotizacionStepDefinition.usuarioHaceClic(java.lang.String)
+  And deja el carrito vacio                                                                 # stepDefinition.cotizacion.CotizacionStepDefinition.carritoVacio()
+  And el usuario hace clic en "Guardar"                                                     # stepDefinition.cotizacion.CotizacionStepDefinition.usuarioHaceClic(java.lang.String)
+  Then el sistema muestra mensaje de error "Es necesario seleccionar al menos un producto." # stepDefinition.cotizacion.CotizacionStepDefinition.validarMensajeError(java.lang.String)
+]]></system-out>
+    <system-err><![CDATA[nov. 06, 2025 1:19:59 A. M. io.cucumber.core.resource.ClasspathScanner safelyLoadClass
+ADVERTENCIA: Failed to load class 'stepDefinition.Cotizacion.CotizacionStepDefinition'.
+By default Cucumber scans the entire classpath for step definitions.
+You can restrict this by configuring the glue path.
+
+Examples:
+ - @CucumberOptions(glue = "com.example.application")
+ - @ConfigurationParameter(key = GLUE_PROPERTY_NAME, value = "com.example.application") - src/test/resources/junit-platform.properties   cucumber.glue=com.example.application
+ - src/test/resources/cucumber.properties         cucumber.glue=com.example.application
+
+java.lang.NoClassDefFoundError: stepDefinition/Cotizacion/CotizacionStepDefinition (wrong name: stepDefinition/cotizacion/CotizacionStepDefinition)
+	at java.base/java.lang.ClassLoader.defineClass1(Native Method)
+	at java.base/java.lang.ClassLoader.defineClass(ClassLoader.java:1027)
+	at java.base/java.security.SecureClassLoader.defineClass(SecureClassLoader.java:150)
+	at java.base/jdk.internal.loader.BuiltinClassLoader.defineClass(BuiltinClassLoader.java:862)
+	at java.base/jdk.internal.loader.BuiltinClassLoader.findClassOnClassPathOrNull(BuiltinClassLoader.java:760)
+	at java.base/jdk.internal.loader.BuiltinClassLoader.loadClassOrNull(BuiltinClassLoader.java:681)
+	at java.base/jdk.internal.loader.BuiltinClassLoader.loadClass(BuiltinClassLoader.java:639)
+	at java.base/jdk.internal.loader.ClassLoaders$AppClassLoader.loadClass(ClassLoaders.java:188)
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:526)
+	at io.cucumber.core.resource.ClasspathScanner.safelyLoadClass(ClasspathScanner.java:107)
+	at io.cucumber.core.resource.ClasspathScanner.lambda$processClassFiles$5(ClasspathScanner.java:99)
+	at io.cucumber.core.resource.PathScanner$ResourceFileVisitor.visitFile(PathScanner.java:75)
+	at io.cucumber.core.resource.PathScanner$ResourceFileVisitor.visitFile(PathScanner.java:60)
+	at java.base/java.nio.file.Files.walkFileTree(Files.java:2799)
+	at io.cucumber.core.resource.PathScanner.findResourcesForPath(PathScanner.java:53)
+	at io.cucumber.core.resource.PathScanner.findResourcesForUri(PathScanner.java:31)
+	at io.cucumber.core.resource.ClasspathScanner.findClassesForUri(ClasspathScanner.java:73)
+	at io.cucumber.core.resource.ClasspathScanner.lambda$findClassesForUris$3(ClasspathScanner.java:65)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:921)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:682)
+	at io.cucumber.core.resource.ClasspathScanner.findClassesForUris(ClasspathScanner.java:68)
+	at io.cucumber.core.resource.ClasspathScanner.scanForClassesInPackage(ClasspathScanner.java:52)
+	at io.cucumber.core.resource.ClasspathScanner.scanForClassesInPackage(ClasspathScanner.java:115)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197)
+	at java.base/java.util.stream.ReferencePipeline$2$1.accept(ReferencePipeline.java:179)
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708)
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509)
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499)
+	at java.base/java.util.stream.ForEachOps$ForEachOp.evaluateSequential(ForEachOps.java:151)
+	at java.base/java.util.stream.ForEachOps$ForEachOp$OfRef.evaluateSequential(ForEachOps.java:174)
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:234)
+	at java.base/java.util.stream.ReferencePipeline.forEach(ReferencePipeline.java:596)
+	at io.cucumber.java.JavaBackend.loadGlue(JavaBackend.java:41)
+	at io.cucumber.core.runner.Runner.<init>(Runner.java:56)
+	at io.cucumber.core.runtime.ThreadLocalRunnerSupplier.createRunner(ThreadLocalRunnerSupplier.java:47)
+	at java.base/java.lang.ThreadLocal$SuppliedThreadLocal.initialValue(ThreadLocal.java:357)
+	at java.base/java.lang.ThreadLocal.setInitialValue(ThreadLocal.java:225)
+	at java.base/java.lang.ThreadLocal.get(ThreadLocal.java:194)
+	at java.base/java.lang.ThreadLocal.get(ThreadLocal.java:172)
+	at io.cucumber.core.runtime.ThreadLocalRunnerSupplier.get(ThreadLocalRunnerSupplier.java:40)
+	at io.cucumber.core.runtime.RethrowingThrowableCollector.executeAndThrow(RethrowingThrowableCollector.java:35)
+	at io.cucumber.core.runtime.CucumberExecutionContext.getRunner(CucumberExecutionContext.java:140)
+	at io.cucumber.core.runtime.CucumberExecutionContext.runBeforeAllHooks(CucumberExecutionContext.java:92)
+	at io.cucumber.core.runtime.CucumberExecutionContext.lambda$runFeatures$6(CucumberExecutionContext.java:146)
+	at io.cucumber.core.runtime.CucumberExecutionContext.execute(CucumberExecutionContext.java:162)
+	at io.cucumber.core.runtime.CucumberExecutionContext.runFeatures(CucumberExecutionContext.java:145)
+	at io.cucumber.junit.Cucumber$StartAndFinishTestRun.evaluate(Cucumber.java:226)
+	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:316)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeWithRerun(JUnit4Provider.java:240)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:214)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:155)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+
+SLF4J(W): No SLF4J providers were found.
+SLF4J(W): Defaulting to no-operation (NOP) logger implementation
+SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
+nov. 06, 2025 1:20:02 A. M. org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+ADVERTENCIA: Unable to find CDP implementation matching 141
+nov. 06, 2025 1:20:02 A. M. org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+ADVERTENCIA: Unable to find version of CDP to use for 141.0.7390.123. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.23.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="Crear cotización sin fecha de vencimiento" classname="Registro y gestión de cotizaciones en SIGES" time="40.073">
+    <error message="Expected condition failed: waiting for element to be clickable: By.xpath: //span[normalize-space()=&apos;Cotización&apos;] (tried for 40 second(s) with 500 milliseconds interval)&#10;Build info: version: &apos;4.23.0&apos;, revision: &apos;4df0a231af&apos;&#10;System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.7&apos;&#10;Driver info: org.openqa.selenium.chrome.ChromeDriver&#10;Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 141.0.7390.123, chrome: {chromedriverVersion: 141.0.7390.122 (b477534e7e1..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61706}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61706/devtoo..., se:cdpVersion: 141.0.7390.123, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}&#10;Session ID: b4aec3889e271d13b4f24464677e4e9c" type="org.openqa.selenium.TimeoutException"><![CDATA[org.openqa.selenium.TimeoutException: 
+Expected condition failed: waiting for element to be clickable: By.xpath: //span[normalize-space()='Cotización'] (tried for 40 second(s) with 500 milliseconds interval)
+Build info: version: '4.23.0', revision: '4df0a231af'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 141.0.7390.123, chrome: {chromedriverVersion: 141.0.7390.122 (b477534e7e1..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61706}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61706/devtoo..., se:cdpVersion: 141.0.7390.123, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: b4aec3889e271d13b4f24464677e4e9c
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at page.CotizacionPage.irAModuloCotizacion(CotizacionPage.java:21)
+	at stepDefinition.cotizacion.CotizacionStepDefinition.accederModuloCotizacion(CotizacionStepDefinition.java:32)
+	at ✽.accede al modulo de Cotizacion(file:///E:/CALIDAD/ProyectoBaseSelenium/src/test/resources/feature/Cotizacion/registrarcotizacion.feature:9)
+]]></error>
+    <system-out><![CDATA[
+@TestOk @Cotizacion002
+Scenario: Crear cotización sin fecha de vencimiento                                                # src/test/resources/feature/Cotizacion/registrarcotizacion.feature:19
+✅ Usuario ya autenticado en SIGES.
+  Given que el usuario inicia sesion correctamente en SIGES                                        # stepDefinition.cotizacion.CotizacionStepDefinition.usuarioIniciaSesion()
+✅ Centro seleccionado: CA PRINCIPAL
+  And selecciona el centro "CA PRINCIPAL"                                                          # stepDefinition.cotizacion.CotizacionStepDefinition.seleccionarCentro(java.lang.String)
+  And accede al modulo de Cotizacion                                                               # stepDefinition.cotizacion.CotizacionStepDefinition.accederModuloCotizacion()
+      org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: By.xpath: //span[normalize-space()='Cotización'] (tried for 40 second(s) with 500 milliseconds interval)
+Build info: version: '4.23.0', revision: '4df0a231af'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 141.0.7390.123, chrome: {chromedriverVersion: 141.0.7390.122 (b477534e7e1..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61706}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61706/devtoo..., se:cdpVersion: 141.0.7390.123, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: b4aec3889e271d13b4f24464677e4e9c
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at page.CotizacionPage.irAModuloCotizacion(CotizacionPage.java:21)
+	at stepDefinition.cotizacion.CotizacionStepDefinition.accederModuloCotizacion(CotizacionStepDefinition.java:32)
+	at ✽.accede al modulo de Cotizacion(file:///E:/CALIDAD/ProyectoBaseSelenium/src/test/resources/feature/Cotizacion/registrarcotizacion.feature:9)
+
+  When el usuario hace clic en "Nueva Cotización"                                                  # stepDefinition.cotizacion.CotizacionStepDefinition.usuarioHaceClic(java.lang.String)
+  And selecciona un producto valido como "5705 | BOTON DE ACCIONAMIENTO LATERAL CUAD. BREMEN NSAF" # stepDefinition.cotizacion.CotizacionStepDefinition.seleccionarProductoValido(java.lang.String)
+  And deja la fecha de vencimiento vacia                                                           # stepDefinition.cotizacion.CotizacionStepDefinition.fechaVencimientoVacia()
+  And el usuario hace clic en "Guardar"                                                            # stepDefinition.cotizacion.CotizacionStepDefinition.usuarioHaceClic(java.lang.String)
+  Then el sistema muestra mensaje de error "Es necesario ingresar la fecha de cotización."         # stepDefinition.cotizacion.CotizacionStepDefinition.validarMensajeError(java.lang.String)
+]]></system-out>
+  </testcase>
+  <testcase name="Crear cotización sin cliente" classname="Registro y gestión de cotizaciones en SIGES" time="40.512">
+    <error message="Expected condition failed: waiting for element to be clickable: By.xpath: //span[normalize-space()=&apos;Cotización&apos;] (tried for 40 second(s) with 500 milliseconds interval)&#10;Build info: version: &apos;4.23.0&apos;, revision: &apos;4df0a231af&apos;&#10;System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.7&apos;&#10;Driver info: org.openqa.selenium.chrome.ChromeDriver&#10;Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 141.0.7390.123, chrome: {chromedriverVersion: 141.0.7390.122 (b477534e7e1..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61706}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61706/devtoo..., se:cdpVersion: 141.0.7390.123, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}&#10;Session ID: b4aec3889e271d13b4f24464677e4e9c" type="org.openqa.selenium.TimeoutException"><![CDATA[org.openqa.selenium.TimeoutException: 
+Expected condition failed: waiting for element to be clickable: By.xpath: //span[normalize-space()='Cotización'] (tried for 40 second(s) with 500 milliseconds interval)
+Build info: version: '4.23.0', revision: '4df0a231af'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 141.0.7390.123, chrome: {chromedriverVersion: 141.0.7390.122 (b477534e7e1..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61706}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61706/devtoo..., se:cdpVersion: 141.0.7390.123, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: b4aec3889e271d13b4f24464677e4e9c
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at page.CotizacionPage.irAModuloCotizacion(CotizacionPage.java:21)
+	at stepDefinition.cotizacion.CotizacionStepDefinition.accederModuloCotizacion(CotizacionStepDefinition.java:32)
+	at ✽.accede al modulo de Cotizacion(file:///E:/CALIDAD/ProyectoBaseSelenium/src/test/resources/feature/Cotizacion/registrarcotizacion.feature:9)
+]]></error>
+    <system-out><![CDATA[
+@TestOk @Cotizacion003
+Scenario: Crear cotización sin cliente                                                             # src/test/resources/feature/Cotizacion/registrarcotizacion.feature:27
+✅ Usuario ya autenticado en SIGES.
+  Given que el usuario inicia sesion correctamente en SIGES                                        # stepDefinition.cotizacion.CotizacionStepDefinition.usuarioIniciaSesion()
+✅ Centro seleccionado: CA PRINCIPAL
+  And selecciona el centro "CA PRINCIPAL"                                                          # stepDefinition.cotizacion.CotizacionStepDefinition.seleccionarCentro(java.lang.String)
+  And accede al modulo de Cotizacion                                                               # stepDefinition.cotizacion.CotizacionStepDefinition.accederModuloCotizacion()
+      org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: By.xpath: //span[normalize-space()='Cotización'] (tried for 40 second(s) with 500 milliseconds interval)
+Build info: version: '4.23.0', revision: '4df0a231af'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 141.0.7390.123, chrome: {chromedriverVersion: 141.0.7390.122 (b477534e7e1..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61706}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61706/devtoo..., se:cdpVersion: 141.0.7390.123, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: b4aec3889e271d13b4f24464677e4e9c
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at page.CotizacionPage.irAModuloCotizacion(CotizacionPage.java:21)
+	at stepDefinition.cotizacion.CotizacionStepDefinition.accederModuloCotizacion(CotizacionStepDefinition.java:32)
+	at ✽.accede al modulo de Cotizacion(file:///E:/CALIDAD/ProyectoBaseSelenium/src/test/resources/feature/Cotizacion/registrarcotizacion.feature:9)
+
+  When el usuario hace clic en "Nueva Cotización"                                                  # stepDefinition.cotizacion.CotizacionStepDefinition.usuarioHaceClic(java.lang.String)
+  And selecciona un producto valido como "5705 | BOTON DE ACCIONAMIENTO LATERAL CUAD. BREMEN NSAF" # stepDefinition.cotizacion.CotizacionStepDefinition.seleccionarProductoValido(java.lang.String)
+  And no selecciona cliente                                                                        # stepDefinition.cotizacion.CotizacionStepDefinition.noSeleccionaCliente()
+  And llena la fecha de vencimiento "05/11/2025"                                                   # stepDefinition.cotizacion.CotizacionStepDefinition.llenarFechaVencimiento(java.lang.String)
+  And el usuario hace clic en "Guardar"                                                            # stepDefinition.cotizacion.CotizacionStepDefinition.usuarioHaceClic(java.lang.String)
+  Then el sistema muestra mensaje de error "Es necesario ingresar un cliente válido."              # stepDefinition.cotizacion.CotizacionStepDefinition.validarMensajeError(java.lang.String)
+]]></system-out>
+  </testcase>
+  <testcase name="Crear cotización con importe total igual a 0" classname="Registro y gestión de cotizaciones en SIGES" time="40.096">
+    <error message="Expected condition failed: waiting for element to be clickable: By.xpath: //span[normalize-space()=&apos;Cotización&apos;] (tried for 40 second(s) with 500 milliseconds interval)&#10;Build info: version: &apos;4.23.0&apos;, revision: &apos;4df0a231af&apos;&#10;System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.7&apos;&#10;Driver info: org.openqa.selenium.chrome.ChromeDriver&#10;Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 141.0.7390.123, chrome: {chromedriverVersion: 141.0.7390.122 (b477534e7e1..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61706}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61706/devtoo..., se:cdpVersion: 141.0.7390.123, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}&#10;Session ID: b4aec3889e271d13b4f24464677e4e9c" type="org.openqa.selenium.TimeoutException"><![CDATA[org.openqa.selenium.TimeoutException: 
+Expected condition failed: waiting for element to be clickable: By.xpath: //span[normalize-space()='Cotización'] (tried for 40 second(s) with 500 milliseconds interval)
+Build info: version: '4.23.0', revision: '4df0a231af'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 141.0.7390.123, chrome: {chromedriverVersion: 141.0.7390.122 (b477534e7e1..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61706}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61706/devtoo..., se:cdpVersion: 141.0.7390.123, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: b4aec3889e271d13b4f24464677e4e9c
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at page.CotizacionPage.irAModuloCotizacion(CotizacionPage.java:21)
+	at stepDefinition.cotizacion.CotizacionStepDefinition.accederModuloCotizacion(CotizacionStepDefinition.java:32)
+	at ✽.accede al modulo de Cotizacion(file:///E:/CALIDAD/ProyectoBaseSelenium/src/test/resources/feature/Cotizacion/registrarcotizacion.feature:9)
+]]></error>
+    <system-out><![CDATA[
+@TestOk @Cotizacion004
+Scenario: Crear cotización con importe total igual a 0                                              # src/test/resources/feature/Cotizacion/registrarcotizacion.feature:36
+✅ Usuario ya autenticado en SIGES.
+  Given que el usuario inicia sesion correctamente en SIGES                                         # stepDefinition.cotizacion.CotizacionStepDefinition.usuarioIniciaSesion()
+✅ Centro seleccionado: CA PRINCIPAL
+  And selecciona el centro "CA PRINCIPAL"                                                           # stepDefinition.cotizacion.CotizacionStepDefinition.seleccionarCentro(java.lang.String)
+  And accede al modulo de Cotizacion                                                                # stepDefinition.cotizacion.CotizacionStepDefinition.accederModuloCotizacion()
+      org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: By.xpath: //span[normalize-space()='Cotización'] (tried for 40 second(s) with 500 milliseconds interval)
+Build info: version: '4.23.0', revision: '4df0a231af'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 141.0.7390.123, chrome: {chromedriverVersion: 141.0.7390.122 (b477534e7e1..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61706}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61706/devtoo..., se:cdpVersion: 141.0.7390.123, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: b4aec3889e271d13b4f24464677e4e9c
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at page.CotizacionPage.irAModuloCotizacion(CotizacionPage.java:21)
+	at stepDefinition.cotizacion.CotizacionStepDefinition.accederModuloCotizacion(CotizacionStepDefinition.java:32)
+	at ✽.accede al modulo de Cotizacion(file:///E:/CALIDAD/ProyectoBaseSelenium/src/test/resources/feature/Cotizacion/registrarcotizacion.feature:9)
+
+  When el usuario hace clic en "Nueva Cotización"                                                   # stepDefinition.cotizacion.CotizacionStepDefinition.usuarioHaceClic(java.lang.String)
+  And selecciona producto "5868 | CANDADO CUERPO DE HIERRO 30 MM COLOR LATON TRUPER" con cantidad 0 # stepDefinition.cotizacion.CotizacionStepDefinition.seleccionarProductoConCantidad(java.lang.String,java.lang.Integer)
+  And llena la fecha de vencimiento "05/11/2025"                                                    # stepDefinition.cotizacion.CotizacionStepDefinition.llenarFechaVencimiento(java.lang.String)
+  And el usuario hace clic en "Guardar"                                                             # stepDefinition.cotizacion.CotizacionStepDefinition.usuarioHaceClic(java.lang.String)
+  Then el sistema muestra mensaje de error "El importe total debe ser mayor a 0.00."                # stepDefinition.cotizacion.CotizacionStepDefinition.validarMensajeError(java.lang.String)
+]]></system-out>
+  </testcase>
+  <testcase name="Crear cotización válida con un producto y cliente" classname="Registro y gestión de cotizaciones en SIGES" time="71.581">
+    <error message="Expected condition failed: waiting for element to be clickable: By.id: cantidad-0 (tried for 40 second(s) with 500 milliseconds interval)&#10;Build info: version: &apos;4.23.0&apos;, revision: &apos;4df0a231af&apos;&#10;System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.7&apos;&#10;Driver info: org.openqa.selenium.chrome.ChromeDriver&#10;Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 141.0.7390.123, chrome: {chromedriverVersion: 141.0.7390.122 (b477534e7e1..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61706}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61706/devtoo..., se:cdpVersion: 141.0.7390.123, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}&#10;Session ID: b4aec3889e271d13b4f24464677e4e9c" type="org.openqa.selenium.TimeoutException"><![CDATA[org.openqa.selenium.TimeoutException: 
+Expected condition failed: waiting for element to be clickable: By.id: cantidad-0 (tried for 40 second(s) with 500 milliseconds interval)
+Build info: version: '4.23.0', revision: '4df0a231af'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 141.0.7390.123, chrome: {chromedriverVersion: 141.0.7390.122 (b477534e7e1..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61706}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61706/devtoo..., se:cdpVersion: 141.0.7390.123, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: b4aec3889e271d13b4f24464677e4e9c
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at page.CotizacionPage.seleccionarProductoPorConcepto(CotizacionPage.java:68)
+	at stepDefinition.cotizacion.CotizacionStepDefinition.seleccionarProductoConCantidad(CotizacionStepDefinition.java:87)
+	at ✽.selecciona producto "1083037501 | LATEX ALMENDRA 1 GL FAST" con cantidad 2(file:///E:/CALIDAD/ProyectoBaseSelenium/src/test/resources/feature/Cotizacion/registrarcotizacion.feature:47)
+]]></error>
+    <system-out><![CDATA[
+@TestOk @Cotizacion005
+Scenario: Crear cotización válida con un producto y cliente                      # src/test/resources/feature/Cotizacion/registrarcotizacion.feature:44
+✅ Usuario ya autenticado en SIGES.
+  Given que el usuario inicia sesion correctamente en SIGES                      # stepDefinition.cotizacion.CotizacionStepDefinition.usuarioIniciaSesion()
+✅ Centro seleccionado: CA PRINCIPAL
+  And selecciona el centro "CA PRINCIPAL"                                        # stepDefinition.cotizacion.CotizacionStepDefinition.seleccionarCentro(java.lang.String)
+✅ Accedió al módulo Cotización.
+  And accede al modulo de Cotizacion                                             # stepDefinition.cotizacion.CotizacionStepDefinition.accederModuloCotizacion()
+✅ Botón 'Nueva Cotización' presionado.
+  When el usuario hace clic en "Nueva Cotización"                                # stepDefinition.cotizacion.CotizacionStepDefinition.usuarioHaceClic(java.lang.String)
+✅ Cliente ingresado: 000000000
+  And selecciona cliente "000000000"                                             # stepDefinition.cotizacion.CotizacionStepDefinition.seleccionarCliente(java.lang.String)
+  And selecciona producto "1083037501 | LATEX ALMENDRA 1 GL FAST" con cantidad 2 # stepDefinition.cotizacion.CotizacionStepDefinition.seleccionarProductoConCantidad(java.lang.String,java.lang.Integer)
+      org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: By.id: cantidad-0 (tried for 40 second(s) with 500 milliseconds interval)
+Build info: version: '4.23.0', revision: '4df0a231af'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 141.0.7390.123, chrome: {chromedriverVersion: 141.0.7390.122 (b477534e7e1..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61706}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61706/devtoo..., se:cdpVersion: 141.0.7390.123, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: b4aec3889e271d13b4f24464677e4e9c
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at page.CotizacionPage.seleccionarProductoPorConcepto(CotizacionPage.java:68)
+	at stepDefinition.cotizacion.CotizacionStepDefinition.seleccionarProductoConCantidad(CotizacionStepDefinition.java:87)
+	at ✽.selecciona producto "1083037501 | LATEX ALMENDRA 1 GL FAST" con cantidad 2(file:///E:/CALIDAD/ProyectoBaseSelenium/src/test/resources/feature/Cotizacion/registrarcotizacion.feature:47)
+
+  And llena la fecha de vencimiento "05/11/2025"                                 # stepDefinition.cotizacion.CotizacionStepDefinition.llenarFechaVencimiento(java.lang.String)
+  And el usuario hace clic en "Guardar"                                          # stepDefinition.cotizacion.CotizacionStepDefinition.usuarioHaceClic(java.lang.String)
+  Then el sistema muestra mensaje "Cotización registrada exitosamente."
+]]></system-out>
+  </testcase>
+  <testcase name="Verificar que la cotización creada se muestre en la bandeja" classname="Registro y gestión de cotizaciones en SIGES" time="1.179">
+    <error message="The step &apos;existe una cotización registrada&apos; and 1 other step(s) are undefined.&#10;You can implement these steps using the snippet(s) below:&#10;&#10;@Given(&quot;existe una cotización registrada&quot;)&#10;public void existe_una_cotización_registrada() {&#10;    // Write code here that turns the phrase above into concrete actions&#10;    throw new io.cucumber.java.PendingException();&#10;}&#10;@When(&quot;el usuario regresa a la bandeja de cotizaciones&quot;)&#10;public void el_usuario_regresa_a_la_bandeja_de_cotizaciones() {&#10;    // Write code here that turns the phrase above into concrete actions&#10;    throw new io.cucumber.java.PendingException();&#10;}&#10;" type="io.cucumber.junit.UndefinedStepException"><![CDATA[io.cucumber.junit.UndefinedStepException: 
+The step 'existe una cotización registrada' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("existe una cotización registrada")
+public void existe_una_cotización_registrada() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("el usuario regresa a la bandeja de cotizaciones")
+public void el_usuario_regresa_a_la_bandeja_de_cotizaciones() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+]]></error>
+    <system-out><![CDATA[
+@TestOk @Cotizacion006
+Scenario: Verificar que la cotización creada se muestre en la bandeja # src/test/resources/feature/Cotizacion/registrarcotizacion.feature:53
+✅ Usuario ya autenticado en SIGES.
+  Given que el usuario inicia sesion correctamente en SIGES           # stepDefinition.cotizacion.CotizacionStepDefinition.usuarioIniciaSesion()
+✅ Centro seleccionado: CA PRINCIPAL
+  And selecciona el centro "CA PRINCIPAL"                             # stepDefinition.cotizacion.CotizacionStepDefinition.seleccionarCentro(java.lang.String)
+✅ Accedió al módulo Cotización.
+  And accede al modulo de Cotizacion                                  # stepDefinition.cotizacion.CotizacionStepDefinition.accederModuloCotizacion()
+  Given existe una cotización registrada
+  When el usuario regresa a la bandeja de cotizaciones
+  Then la cotizacion se muestra en la lista con estado "Confirmado"   # stepDefinition.cotizacion.CotizacionStepDefinition.validarCotizacionEnLista(java.lang.String)
+]]></system-out>
+  </testcase>
+  <testcase name="Buscar cotización por cliente" classname="Registro y gestión de cotizaciones en SIGES" time="1.146">
+    <error message="The step &apos;existen varias cotizaciones registradas&apos; and 1 other step(s) are undefined.&#10;You can implement these steps using the snippet(s) below:&#10;&#10;@Given(&quot;existen varias cotizaciones registradas&quot;)&#10;public void existen_varias_cotizaciones_registradas() {&#10;    // Write code here that turns the phrase above into concrete actions&#10;    throw new io.cucumber.java.PendingException();&#10;}&#10;@Then(&quot;el sistema muestra solo las cotizaciones del cliente indicado&quot;)&#10;public void el_sistema_muestra_solo_las_cotizaciones_del_cliente_indicado() {&#10;    // Write code here that turns the phrase above into concrete actions&#10;    throw new io.cucumber.java.PendingException();&#10;}&#10;" type="io.cucumber.junit.UndefinedStepException"><![CDATA[io.cucumber.junit.UndefinedStepException: 
+The step 'existen varias cotizaciones registradas' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("existen varias cotizaciones registradas")
+public void existen_varias_cotizaciones_registradas() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("el sistema muestra solo las cotizaciones del cliente indicado")
+public void el_sistema_muestra_solo_las_cotizaciones_del_cliente_indicado() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+]]></error>
+    <system-out><![CDATA[
+@TestOk @Cotizacion007
+Scenario: Buscar cotización por cliente                              # src/test/resources/feature/Cotizacion/registrarcotizacion.feature:59
+✅ Usuario ya autenticado en SIGES.
+  Given que el usuario inicia sesion correctamente en SIGES          # stepDefinition.cotizacion.CotizacionStepDefinition.usuarioIniciaSesion()
+✅ Centro seleccionado: CA PRINCIPAL
+  And selecciona el centro "CA PRINCIPAL"                            # stepDefinition.cotizacion.CotizacionStepDefinition.seleccionarCentro(java.lang.String)
+✅ Accedió al módulo Cotización.
+  And accede al modulo de Cotizacion                                 # stepDefinition.cotizacion.CotizacionStepDefinition.accederModuloCotizacion()
+  Given existen varias cotizaciones registradas
+  When el usuario ingresa el nombre del cliente en el campo "Buscar" # stepDefinition.cotizacion.CotizacionStepDefinition.buscarPorCliente(java.lang.String)
+  Then el sistema muestra solo las cotizaciones del cliente indicado
+]]></system-out>
+  </testcase>
+  <testcase name="Filtrar cotizaciones por rango de fechas" classname="Registro y gestión de cotizaciones en SIGES" time="1.218">
+    <error message="The step &apos;existen cotizaciones registradas en distintas fechas&apos; and 1 other step(s) are undefined.&#10;You can implement these steps using the snippet(s) below:&#10;&#10;@Given(&quot;existen cotizaciones registradas en distintas fechas&quot;)&#10;public void existen_cotizaciones_registradas_en_distintas_fechas() {&#10;    // Write code here that turns the phrase above into concrete actions&#10;    throw new io.cucumber.java.PendingException();&#10;}&#10;@Then(&quot;el sistema muestra solo las cotizaciones dentro del rango&quot;)&#10;public void el_sistema_muestra_solo_las_cotizaciones_dentro_del_rango() {&#10;    // Write code here that turns the phrase above into concrete actions&#10;    throw new io.cucumber.java.PendingException();&#10;}&#10;" type="io.cucumber.junit.UndefinedStepException"><![CDATA[io.cucumber.junit.UndefinedStepException: 
+The step 'existen cotizaciones registradas en distintas fechas' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("existen cotizaciones registradas en distintas fechas")
+public void existen_cotizaciones_registradas_en_distintas_fechas() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("el sistema muestra solo las cotizaciones dentro del rango")
+public void el_sistema_muestra_solo_las_cotizaciones_dentro_del_rango() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+]]></error>
+    <system-out><![CDATA[
+@TestOk @Cotizacion008
+Scenario: Filtrar cotizaciones por rango de fechas                  # src/test/resources/feature/Cotizacion/registrarcotizacion.feature:65
+✅ Usuario ya autenticado en SIGES.
+  Given que el usuario inicia sesion correctamente en SIGES         # stepDefinition.cotizacion.CotizacionStepDefinition.usuarioIniciaSesion()
+✅ Centro seleccionado: CA PRINCIPAL
+  And selecciona el centro "CA PRINCIPAL"                           # stepDefinition.cotizacion.CotizacionStepDefinition.seleccionarCentro(java.lang.String)
+✅ Accedió al módulo Cotización.
+  And accede al modulo de Cotizacion                                # stepDefinition.cotizacion.CotizacionStepDefinition.accederModuloCotizacion()
+  Given existen cotizaciones registradas en distintas fechas
+  When el usuario selecciona rango del "01/11/2025" al "05/11/2025" # stepDefinition.cotizacion.CotizacionStepDefinition.filtrarPorFechas(java.lang.String,java.lang.String)
+  Then el sistema muestra solo las cotizaciones dentro del rango
+]]></system-out>
+  </testcase>
+  <testcase name="Editar una cotización existente" classname="Registro y gestión de cotizaciones en SIGES" time="1.19">
+    <error message="The step &apos;el usuario visualiza la bandeja de cotizaciones&apos; and 2 other step(s) are undefined.&#10;You can implement these steps using the snippet(s) below:&#10;&#10;@Given(&quot;el usuario visualiza la bandeja de cotizaciones&quot;)&#10;public void el_usuario_visualiza_la_bandeja_de_cotizaciones() {&#10;    // Write code here that turns the phrase above into concrete actions&#10;    throw new io.cucumber.java.PendingException();&#10;}&#10;@When(&quot;modifica la cantidad de un producto&quot;)&#10;public void modifica_la_cantidad_de_un_producto() {&#10;    // Write code here that turns the phrase above into concrete actions&#10;    throw new io.cucumber.java.PendingException();&#10;}&#10;@Then(&quot;el sistema muestra mensaje {string}&quot;)&#10;public void el_sistema_muestra_mensaje(String string) {&#10;    // Write code here that turns the phrase above into concrete actions&#10;    throw new io.cucumber.java.PendingException();&#10;}&#10;" type="io.cucumber.junit.UndefinedStepException"><![CDATA[io.cucumber.junit.UndefinedStepException: 
+The step 'el usuario visualiza la bandeja de cotizaciones' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("el usuario visualiza la bandeja de cotizaciones")
+public void el_usuario_visualiza_la_bandeja_de_cotizaciones() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("modifica la cantidad de un producto")
+public void modifica_la_cantidad_de_un_producto() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("el sistema muestra mensaje {string}")
+public void el_sistema_muestra_mensaje(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+]]></error>
+    <system-out><![CDATA[
+@TestOk @Cotizacion009
+Scenario: Editar una cotización existente                              # src/test/resources/feature/Cotizacion/registrarcotizacion.feature:71
+✅ Usuario ya autenticado en SIGES.
+  Given que el usuario inicia sesion correctamente en SIGES            # stepDefinition.cotizacion.CotizacionStepDefinition.usuarioIniciaSesion()
+✅ Centro seleccionado: CA PRINCIPAL
+  And selecciona el centro "CA PRINCIPAL"                              # stepDefinition.cotizacion.CotizacionStepDefinition.seleccionarCentro(java.lang.String)
+✅ Accedió al módulo Cotización.
+  And accede al modulo de Cotizacion                                   # stepDefinition.cotizacion.CotizacionStepDefinition.accederModuloCotizacion()
+  Given el usuario visualiza la bandeja de cotizaciones
+  When el usuario hace clic en "Editar"                                # stepDefinition.cotizacion.CotizacionStepDefinition.usuarioHaceClic(java.lang.String)
+  And modifica la cantidad de un producto
+  And el usuario hace clic en "Guardar"                                # stepDefinition.cotizacion.CotizacionStepDefinition.usuarioHaceClic(java.lang.String)
+  Then el sistema muestra mensaje "La operación se realizó con éxito."
+]]></system-out>
+  </testcase>
+  <testcase name="Eliminar una cotización existente" classname="Registro y gestión de cotizaciones en SIGES" time="1.175">
+    <error message="The step &apos;el usuario visualiza la bandeja de cotizaciones&apos; and 1 other step(s) are undefined.&#10;You can implement these steps using the snippet(s) below:&#10;&#10;@Given(&quot;el usuario visualiza la bandeja de cotizaciones&quot;)&#10;public void el_usuario_visualiza_la_bandeja_de_cotizaciones() {&#10;    // Write code here that turns the phrase above into concrete actions&#10;    throw new io.cucumber.java.PendingException();&#10;}&#10;@Then(&quot;el sistema solicita confirmacion y elimina el registro&quot;)&#10;public void el_sistema_solicita_confirmacion_y_elimina_el_registro() {&#10;    // Write code here that turns the phrase above into concrete actions&#10;    throw new io.cucumber.java.PendingException();&#10;}&#10;" type="io.cucumber.junit.UndefinedStepException"><![CDATA[io.cucumber.junit.UndefinedStepException: 
+The step 'el usuario visualiza la bandeja de cotizaciones' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("el usuario visualiza la bandeja de cotizaciones")
+public void el_usuario_visualiza_la_bandeja_de_cotizaciones() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("el sistema solicita confirmacion y elimina el registro")
+public void el_sistema_solicita_confirmacion_y_elimina_el_registro() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+]]></error>
+    <system-out><![CDATA[
+@TestOk @Cotizacion010
+Scenario: Eliminar una cotización existente                   # src/test/resources/feature/Cotizacion/registrarcotizacion.feature:79
+✅ Usuario ya autenticado en SIGES.
+  Given que el usuario inicia sesion correctamente en SIGES   # stepDefinition.cotizacion.CotizacionStepDefinition.usuarioIniciaSesion()
+✅ Centro seleccionado: CA PRINCIPAL
+  And selecciona el centro "CA PRINCIPAL"                     # stepDefinition.cotizacion.CotizacionStepDefinition.seleccionarCentro(java.lang.String)
+✅ Accedió al módulo Cotización.
+  And accede al modulo de Cotizacion                          # stepDefinition.cotizacion.CotizacionStepDefinition.accederModuloCotizacion()
+  Given el usuario visualiza la bandeja de cotizaciones
+  When el usuario hace clic en "Eliminar"                     # stepDefinition.cotizacion.CotizacionStepDefinition.usuarioHaceClic(java.lang.String)
+  Then el sistema solicita confirmacion y elimina el registro
+]]></system-out>
+  </testcase>
+  <testcase name="Intentar eliminar una cotización inexistente" classname="Registro y gestión de cotizaciones en SIGES" time="1.202">
+    <error message="The step &apos;el usuario intenta eliminar un registro no disponible&apos; and 1 other step(s) are undefined.&#10;You can implement these steps using the snippet(s) below:&#10;&#10;@When(&quot;el usuario intenta eliminar un registro no disponible&quot;)&#10;public void el_usuario_intenta_eliminar_un_registro_no_disponible() {&#10;    // Write code here that turns the phrase above into concrete actions&#10;    throw new io.cucumber.java.PendingException();&#10;}&#10;@Then(&quot;el sistema muestra mensaje {string}&quot;)&#10;public void el_sistema_muestra_mensaje(String string) {&#10;    // Write code here that turns the phrase above into concrete actions&#10;    throw new io.cucumber.java.PendingException();&#10;}&#10;" type="io.cucumber.junit.UndefinedStepException"><![CDATA[io.cucumber.junit.UndefinedStepException: 
+The step 'el usuario intenta eliminar un registro no disponible' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@When("el usuario intenta eliminar un registro no disponible")
+public void el_usuario_intenta_eliminar_un_registro_no_disponible() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("el sistema muestra mensaje {string}")
+public void el_sistema_muestra_mensaje(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+]]></error>
+    <system-out><![CDATA[
+@TestOk @Cotizacion011
+Scenario: Intentar eliminar una cotización inexistente            # src/test/resources/feature/Cotizacion/registrarcotizacion.feature:85
+✅ Usuario ya autenticado en SIGES.
+  Given que el usuario inicia sesion correctamente en SIGES       # stepDefinition.cotizacion.CotizacionStepDefinition.usuarioIniciaSesion()
+✅ Centro seleccionado: CA PRINCIPAL
+  And selecciona el centro "CA PRINCIPAL"                         # stepDefinition.cotizacion.CotizacionStepDefinition.seleccionarCentro(java.lang.String)
+✅ Accedió al módulo Cotización.
+  And accede al modulo de Cotizacion                              # stepDefinition.cotizacion.CotizacionStepDefinition.accederModuloCotizacion()
+  When el usuario intenta eliminar un registro no disponible
+  Then el sistema muestra mensaje "No se encontró la cotización."
+]]></system-out>
+  </testcase>
+  <testcase name="Crear cotización con varios productos" classname="Registro y gestión de cotizaciones en SIGES" time="2.257">
+    <error message="The step &apos;agrega tres productos validos&apos; and 2 other step(s) are undefined.&#10;You can implement these steps using the snippet(s) below:&#10;&#10;@When(&quot;agrega tres productos validos&quot;)&#10;public void agrega_tres_productos_validos() {&#10;    // Write code here that turns the phrase above into concrete actions&#10;    throw new io.cucumber.java.PendingException();&#10;}&#10;@When(&quot;llena los campos obligatorios&quot;)&#10;public void llena_los_campos_obligatorios() {&#10;    // Write code here that turns the phrase above into concrete actions&#10;    throw new io.cucumber.java.PendingException();&#10;}&#10;@Then(&quot;el sistema registra la cotizacion con el importe total correcto&quot;)&#10;public void el_sistema_registra_la_cotizacion_con_el_importe_total_correcto() {&#10;    // Write code here that turns the phrase above into concrete actions&#10;    throw new io.cucumber.java.PendingException();&#10;}&#10;" type="io.cucumber.junit.UndefinedStepException"><![CDATA[io.cucumber.junit.UndefinedStepException: 
+The step 'agrega tres productos validos' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@When("agrega tres productos validos")
+public void agrega_tres_productos_validos() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("llena los campos obligatorios")
+public void llena_los_campos_obligatorios() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("el sistema registra la cotizacion con el importe total correcto")
+public void el_sistema_registra_la_cotizacion_con_el_importe_total_correcto() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+]]></error>
+    <system-out><![CDATA[
+@TestOk @Cotizacion012
+Scenario: Crear cotización con varios productos                        # src/test/resources/feature/Cotizacion/registrarcotizacion.feature:90
+✅ Usuario ya autenticado en SIGES.
+  Given que el usuario inicia sesion correctamente en SIGES            # stepDefinition.cotizacion.CotizacionStepDefinition.usuarioIniciaSesion()
+✅ Centro seleccionado: CA PRINCIPAL
+  And selecciona el centro "CA PRINCIPAL"                              # stepDefinition.cotizacion.CotizacionStepDefinition.seleccionarCentro(java.lang.String)
+✅ Accedió al módulo Cotización.
+  And accede al modulo de Cotizacion                                   # stepDefinition.cotizacion.CotizacionStepDefinition.accederModuloCotizacion()
+✅ Botón 'Nueva Cotización' presionado.
+  When el usuario hace clic en "Nueva Cotización"                      # stepDefinition.cotizacion.CotizacionStepDefinition.usuarioHaceClic(java.lang.String)
+  And agrega tres productos validos
+  And llena los campos obligatorios
+  And el usuario hace clic en "Guardar"                                # stepDefinition.cotizacion.CotizacionStepDefinition.usuarioHaceClic(java.lang.String)
+  Then el sistema registra la cotizacion con el importe total correcto
+]]></system-out>
+  </testcase>
+  <testcase name="Crear cotización sin seleccionar alias" classname="Registro y gestión de cotizaciones en SIGES" time="0.347">
+    <error message="The step &apos;el usuario crea una cotización sin ingresar alias&apos; and 1 other step(s) are undefined.&#10;You can implement these steps using the snippet(s) below:&#10;&#10;@When(&quot;el usuario crea una cotización sin ingresar alias&quot;)&#10;public void el_usuario_crea_una_cotización_sin_ingresar_alias() {&#10;    // Write code here that turns the phrase above into concrete actions&#10;    throw new io.cucumber.java.PendingException();&#10;}&#10;@Then(&quot;el sistema permite continuar y registra la cotización correctamente&quot;)&#10;public void el_sistema_permite_continuar_y_registra_la_cotización_correctamente() {&#10;    // Write code here that turns the phrase above into concrete actions&#10;    throw new io.cucumber.java.PendingException();&#10;}&#10;" type="io.cucumber.junit.UndefinedStepException"><![CDATA[io.cucumber.junit.UndefinedStepException: 
+The step 'el usuario crea una cotización sin ingresar alias' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@When("el usuario crea una cotización sin ingresar alias")
+public void el_usuario_crea_una_cotización_sin_ingresar_alias() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("el sistema permite continuar y registra la cotización correctamente")
+public void el_sistema_permite_continuar_y_registra_la_cotización_correctamente() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+]]></error>
+    <system-out><![CDATA[
+@TestOk @Cotizacion013
+Scenario: Crear cotización sin seleccionar alias                                 # src/test/resources/feature/Cotizacion/registrarcotizacion.feature:98
+✅ Usuario ya autenticado en SIGES.
+  Given que el usuario inicia sesion correctamente en SIGES                      # stepDefinition.cotizacion.CotizacionStepDefinition.usuarioIniciaSesion()
+✅ Centro seleccionado: CA PRINCIPAL
+  And selecciona el centro "CA PRINCIPAL"                                        # stepDefinition.cotizacion.CotizacionStepDefinition.seleccionarCentro(java.lang.String)
+✅ Accedió al módulo Cotización.
+  And accede al modulo de Cotizacion                                             # stepDefinition.cotizacion.CotizacionStepDefinition.accederModuloCotizacion()
+  When el usuario crea una cotización sin ingresar alias
+  And selecciona un producto valido como "1083037501 | LATEX ALMENDRA 1 GL FAST" # stepDefinition.cotizacion.CotizacionStepDefinition.seleccionarProductoValido(java.lang.String)
+  And llena la fecha de vencimiento "05/11/2025"                                 # stepDefinition.cotizacion.CotizacionStepDefinition.llenarFechaVencimiento(java.lang.String)
+  Then el sistema permite continuar y registra la cotización correctamente
+]]></system-out>
+  </testcase>
+  <testcase name="Verificar que el monto total se actualiza al cambiar cantidades" classname="Registro y gestión de cotizaciones en SIGES" time="0.096">
+    <error message="The step &apos;el usuario cambia la cantidad del producto &quot;VT03004 | INTERRUPTOR DOBLE 2/S PLATA VETO&quot; de 1 a 3 unidades&apos; and 1 other step(s) are undefined.&#10;You can implement these steps using the snippet(s) below:&#10;&#10;@When(&quot;el usuario cambia la cantidad del producto {string} de {int} a {int} unidades&quot;)&#10;public void el_usuario_cambia_la_cantidad_del_producto_de_a_unidades(String string, Integer int1, Integer int2) {&#10;    // Write code here that turns the phrase above into concrete actions&#10;    throw new io.cucumber.java.PendingException();&#10;}&#10;@Then(&quot;el sistema recalcula automaticamente el importe total&quot;)&#10;public void el_sistema_recalcula_automaticamente_el_importe_total() {&#10;    // Write code here that turns the phrase above into concrete actions&#10;    throw new io.cucumber.java.PendingException();&#10;}&#10;" type="io.cucumber.junit.UndefinedStepException"><![CDATA[io.cucumber.junit.UndefinedStepException: 
+The step 'el usuario cambia la cantidad del producto "VT03004 | INTERRUPTOR DOBLE 2/S PLATA VETO" de 1 a 3 unidades' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@When("el usuario cambia la cantidad del producto {string} de {int} a {int} unidades")
+public void el_usuario_cambia_la_cantidad_del_producto_de_a_unidades(String string, Integer int1, Integer int2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("el sistema recalcula automaticamente el importe total")
+public void el_sistema_recalcula_automaticamente_el_importe_total() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+]]></error>
+    <system-out><![CDATA[
+@TestOk @Cotizacion014
+Scenario: Verificar que el monto total se actualiza al cambiar cantidades                                        # src/test/resources/feature/Cotizacion/registrarcotizacion.feature:105
+✅ Usuario ya autenticado en SIGES.
+  Given que el usuario inicia sesion correctamente en SIGES                                                      # stepDefinition.cotizacion.CotizacionStepDefinition.usuarioIniciaSesion()
+✅ Centro seleccionado: CA PRINCIPAL
+  And selecciona el centro "CA PRINCIPAL"                                                                        # stepDefinition.cotizacion.CotizacionStepDefinition.seleccionarCentro(java.lang.String)
+✅ Accedió al módulo Cotización.
+  And accede al modulo de Cotizacion                                                                             # stepDefinition.cotizacion.CotizacionStepDefinition.accederModuloCotizacion()
+  When el usuario cambia la cantidad del producto "VT03004 | INTERRUPTOR DOBLE 2/S PLATA VETO" de 1 a 3 unidades
+  Then el sistema recalcula automaticamente el importe total
+]]></system-out>
+  </testcase>
+  <testcase name="Intentar guardar cotización con producto sin stock" classname="Registro y gestión de cotizaciones en SIGES" time="0.084">
+    <error message="The step &apos;el usuario selecciona un producto sin stock disponible como &quot;9900400337 | LATEX BEIGE (4L) INTERPAINTS&quot;&apos; is undefined.&#10;You can implement this step using the snippet(s) below:&#10;&#10;@When(&quot;el usuario selecciona un producto sin stock disponible como {string}&quot;)&#10;public void el_usuario_selecciona_un_producto_sin_stock_disponible_como(String string) {&#10;    // Write code here that turns the phrase above into concrete actions&#10;    throw new io.cucumber.java.PendingException();&#10;}&#10;" type="io.cucumber.junit.UndefinedStepException"><![CDATA[io.cucumber.junit.UndefinedStepException: 
+The step 'el usuario selecciona un producto sin stock disponible como "9900400337 | LATEX BEIGE (4L) INTERPAINTS"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("el usuario selecciona un producto sin stock disponible como {string}")
+public void el_usuario_selecciona_un_producto_sin_stock_disponible_como(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+]]></error>
+    <system-out><![CDATA[
+@TestOk @Cotizacion015
+Scenario: Intentar guardar cotización con producto sin stock                                                   # src/test/resources/feature/Cotizacion/registrarcotizacion.feature:110
+✅ Usuario ya autenticado en SIGES.
+  Given que el usuario inicia sesion correctamente en SIGES                                                    # stepDefinition.cotizacion.CotizacionStepDefinition.usuarioIniciaSesion()
+✅ Centro seleccionado: CA PRINCIPAL
+  And selecciona el centro "CA PRINCIPAL"                                                                      # stepDefinition.cotizacion.CotizacionStepDefinition.seleccionarCentro(java.lang.String)
+✅ Accedió al módulo Cotización.
+  And accede al modulo de Cotizacion                                                                           # stepDefinition.cotizacion.CotizacionStepDefinition.accederModuloCotizacion()
+  When el usuario selecciona un producto sin stock disponible como "9900400337 | LATEX BEIGE (4L) INTERPAINTS"
+  Then el sistema muestra mensaje de error "No hay stock suficiente para este producto."                       # stepDefinition.cotizacion.CotizacionStepDefinition.validarMensajeError(java.lang.String)
+]]></system-out>
+  </testcase>
+  <testcase name="Verificar cotización con y sin IGV" classname="Registro y gestión de cotizaciones en SIGES" time="0.073">
+    <error message="The step &apos;el usuario marca la opcion &quot;Cotización con IGV&quot;&apos; and 1 other step(s) are undefined.&#10;You can implement these steps using the snippet(s) below:&#10;&#10;@When(&quot;el usuario marca la opcion {string}&quot;)&#10;public void el_usuario_marca_la_opcion(String string) {&#10;    // Write code here that turns the phrase above into concrete actions&#10;    throw new io.cucumber.java.PendingException();&#10;}&#10;@Then(&quot;el sistema recalcula el total incluyendo IGV&quot;)&#10;public void el_sistema_recalcula_el_total_incluyendo_igv() {&#10;    // Write code here that turns the phrase above into concrete actions&#10;    throw new io.cucumber.java.PendingException();&#10;}&#10;" type="io.cucumber.junit.UndefinedStepException"><![CDATA[io.cucumber.junit.UndefinedStepException: 
+The step 'el usuario marca la opcion "Cotización con IGV"' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@When("el usuario marca la opcion {string}")
+public void el_usuario_marca_la_opcion(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("el sistema recalcula el total incluyendo IGV")
+public void el_sistema_recalcula_el_total_incluyendo_igv() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+]]></error>
+    <system-out><![CDATA[
+@TestOk @Cotizacion016
+Scenario: Verificar cotización con y sin IGV                # src/test/resources/feature/Cotizacion/registrarcotizacion.feature:115
+✅ Usuario ya autenticado en SIGES.
+  Given que el usuario inicia sesion correctamente en SIGES # stepDefinition.cotizacion.CotizacionStepDefinition.usuarioIniciaSesion()
+✅ Centro seleccionado: CA PRINCIPAL
+  And selecciona el centro "CA PRINCIPAL"                   # stepDefinition.cotizacion.CotizacionStepDefinition.seleccionarCentro(java.lang.String)
+✅ Accedió al módulo Cotización.
+  And accede al modulo de Cotizacion                        # stepDefinition.cotizacion.CotizacionStepDefinition.accederModuloCotizacion()
+  When el usuario marca la opcion "Cotización con IGV"
+  Then el sistema recalcula el total incluyendo IGV
+]]></system-out>
+  </testcase>
+  <testcase name="Validar formato de fecha incorrecto" classname="Registro y gestión de cotizaciones en SIGES" time="0.076">
+    <error message="The step &apos;el usuario ingresa una fecha invalida &quot;32/13/2025&quot;&apos; is undefined.&#10;You can implement this step using the snippet(s) below:&#10;&#10;@When(&quot;el usuario ingresa una fecha invalida {string}&quot;)&#10;public void el_usuario_ingresa_una_fecha_invalida(String string) {&#10;    // Write code here that turns the phrase above into concrete actions&#10;    throw new io.cucumber.java.PendingException();&#10;}&#10;" type="io.cucumber.junit.UndefinedStepException"><![CDATA[io.cucumber.junit.UndefinedStepException: 
+The step 'el usuario ingresa una fecha invalida "32/13/2025"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("el usuario ingresa una fecha invalida {string}")
+public void el_usuario_ingresa_una_fecha_invalida(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+]]></error>
+    <system-out><![CDATA[
+@TestOk @Cotizacion017
+Scenario: Validar formato de fecha incorrecto                             # src/test/resources/feature/Cotizacion/registrarcotizacion.feature:120
+✅ Usuario ya autenticado en SIGES.
+  Given que el usuario inicia sesion correctamente en SIGES               # stepDefinition.cotizacion.CotizacionStepDefinition.usuarioIniciaSesion()
+✅ Centro seleccionado: CA PRINCIPAL
+  And selecciona el centro "CA PRINCIPAL"                                 # stepDefinition.cotizacion.CotizacionStepDefinition.seleccionarCentro(java.lang.String)
+✅ Accedió al módulo Cotización.
+  And accede al modulo de Cotizacion                                      # stepDefinition.cotizacion.CotizacionStepDefinition.accederModuloCotizacion()
+  When el usuario ingresa una fecha invalida "32/13/2025"
+  Then el sistema muestra mensaje de error "Formato de fecha incorrecto." # stepDefinition.cotizacion.CotizacionStepDefinition.validarMensajeError(java.lang.String)
+]]></system-out>
+  </testcase>
+  <testcase name="Cancelar registro de cotización" classname="Registro y gestión de cotizaciones en SIGES" time="40.207">
+    <error message="Expected condition failed: waiting for element to be clickable: By.xpath: //button[contains(.,&apos;CERRAR&apos;)] (tried for 40 second(s) with 500 milliseconds interval)&#10;Build info: version: &apos;4.23.0&apos;, revision: &apos;4df0a231af&apos;&#10;System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.7&apos;&#10;Driver info: org.openqa.selenium.chrome.ChromeDriver&#10;Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 141.0.7390.123, chrome: {chromedriverVersion: 141.0.7390.122 (b477534e7e1..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61706}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61706/devtoo..., se:cdpVersion: 141.0.7390.123, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}&#10;Session ID: b4aec3889e271d13b4f24464677e4e9c" type="org.openqa.selenium.TimeoutException"><![CDATA[org.openqa.selenium.TimeoutException: 
+Expected condition failed: waiting for element to be clickable: By.xpath: //button[contains(.,'CERRAR')] (tried for 40 second(s) with 500 milliseconds interval)
+Build info: version: '4.23.0', revision: '4df0a231af'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 141.0.7390.123, chrome: {chromedriverVersion: 141.0.7390.122 (b477534e7e1..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61706}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61706/devtoo..., se:cdpVersion: 141.0.7390.123, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: b4aec3889e271d13b4f24464677e4e9c
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at page.CotizacionPage.cerrarCotizacion(CotizacionPage.java:105)
+	at stepDefinition.cotizacion.CotizacionStepDefinition.usuarioHaceClic(CotizacionStepDefinition.java:43)
+	at ✽.el usuario hace clic en "Cerrar"(file:///E:/CALIDAD/ProyectoBaseSelenium/src/test/resources/feature/Cotizacion/registrarcotizacion.feature:127)
+]]></error>
+    <system-out><![CDATA[
+@TestOk @Cotizacion018
+Scenario: Cancelar registro de cotización                   # src/test/resources/feature/Cotizacion/registrarcotizacion.feature:125
+✅ Usuario ya autenticado en SIGES.
+  Given que el usuario inicia sesion correctamente en SIGES # stepDefinition.cotizacion.CotizacionStepDefinition.usuarioIniciaSesion()
+✅ Centro seleccionado: CA PRINCIPAL
+  And selecciona el centro "CA PRINCIPAL"                   # stepDefinition.cotizacion.CotizacionStepDefinition.seleccionarCentro(java.lang.String)
+✅ Accedió al módulo Cotización.
+  And accede al modulo de Cotizacion                        # stepDefinition.cotizacion.CotizacionStepDefinition.accederModuloCotizacion()
+✅ Botón 'Nueva Cotización' presionado.
+  When el usuario hace clic en "Nueva Cotización"           # stepDefinition.cotizacion.CotizacionStepDefinition.usuarioHaceClic(java.lang.String)
+  And el usuario hace clic en "Cerrar"                      # stepDefinition.cotizacion.CotizacionStepDefinition.usuarioHaceClic(java.lang.String)
+      org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: By.xpath: //button[contains(.,'CERRAR')] (tried for 40 second(s) with 500 milliseconds interval)
+Build info: version: '4.23.0', revision: '4df0a231af'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 141.0.7390.123, chrome: {chromedriverVersion: 141.0.7390.122 (b477534e7e1..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61706}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61706/devtoo..., se:cdpVersion: 141.0.7390.123, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: b4aec3889e271d13b4f24464677e4e9c
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at page.CotizacionPage.cerrarCotizacion(CotizacionPage.java:105)
+	at stepDefinition.cotizacion.CotizacionStepDefinition.usuarioHaceClic(CotizacionStepDefinition.java:43)
+	at ✽.el usuario hace clic en "Cerrar"(file:///E:/CALIDAD/ProyectoBaseSelenium/src/test/resources/feature/Cotizacion/registrarcotizacion.feature:127)
+
+  Then el sistema regresa a la bandeja sin guardar cambios
+]]></system-out>
+  </testcase>
+  <testcase name="Verificar persistencia tras refrescar página" classname="Registro y gestión de cotizaciones en SIGES" time="1.16">
+    <error message="The step &apos;el usuario tiene cotizaciones registradas&apos; and 1 other step(s) are undefined.&#10;You can implement these steps using the snippet(s) below:&#10;&#10;@Given(&quot;el usuario tiene cotizaciones registradas&quot;)&#10;public void el_usuario_tiene_cotizaciones_registradas() {&#10;    // Write code here that turns the phrase above into concrete actions&#10;    throw new io.cucumber.java.PendingException();&#10;}&#10;@When(&quot;refresca la bandeja&quot;)&#10;public void refresca_la_bandeja() {&#10;    // Write code here that turns the phrase above into concrete actions&#10;    throw new io.cucumber.java.PendingException();&#10;}&#10;" type="io.cucumber.junit.UndefinedStepException"><![CDATA[io.cucumber.junit.UndefinedStepException: 
+The step 'el usuario tiene cotizaciones registradas' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("el usuario tiene cotizaciones registradas")
+public void el_usuario_tiene_cotizaciones_registradas() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("refresca la bandeja")
+public void refresca_la_bandeja() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+]]></error>
+    <system-out><![CDATA[
+@TestOk @Cotizacion019
+Scenario: Verificar persistencia tras refrescar página      # src/test/resources/feature/Cotizacion/registrarcotizacion.feature:131
+✅ Usuario ya autenticado en SIGES.
+  Given que el usuario inicia sesion correctamente en SIGES # stepDefinition.cotizacion.CotizacionStepDefinition.usuarioIniciaSesion()
+✅ Centro seleccionado: CA PRINCIPAL
+  And selecciona el centro "CA PRINCIPAL"                   # stepDefinition.cotizacion.CotizacionStepDefinition.seleccionarCentro(java.lang.String)
+✅ Accedió al módulo Cotización.
+  And accede al modulo de Cotizacion                        # stepDefinition.cotizacion.CotizacionStepDefinition.accederModuloCotizacion()
+  Given el usuario tiene cotizaciones registradas
+  When refresca la bandeja
+  Then las cotizaciones siguen visibles                     # stepDefinition.cotizacion.CotizacionStepDefinition.validarPersistencia()
+]]></system-out>
+  </testcase>
+  <testcase name="Exportar cotizaciones a Excel" classname="Registro y gestión de cotizaciones en SIGES" time="1.116">
+    <error message="The step &apos;existen cotizaciones registradas&apos; and 2 other step(s) are undefined.&#10;You can implement these steps using the snippet(s) below:&#10;&#10;@Given(&quot;existen cotizaciones registradas&quot;)&#10;public void existen_cotizaciones_registradas() {&#10;    // Write code here that turns the phrase above into concrete actions&#10;    throw new io.cucumber.java.PendingException();&#10;}&#10;@When(&quot;el usuario hace clic en el boton de exportar&quot;)&#10;public void el_usuario_hace_clic_en_el_boton_de_exportar() {&#10;    // Write code here that turns the phrase above into concrete actions&#10;    throw new io.cucumber.java.PendingException();&#10;}&#10;@Then(&quot;el sistema descarga el archivo Excel con la informacion de cotizaciones&quot;)&#10;public void el_sistema_descarga_el_archivo_excel_con_la_informacion_de_cotizaciones() {&#10;    // Write code here that turns the phrase above into concrete actions&#10;    throw new io.cucumber.java.PendingException();&#10;}&#10;" type="io.cucumber.junit.UndefinedStepException"><![CDATA[io.cucumber.junit.UndefinedStepException: 
+The step 'existen cotizaciones registradas' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("existen cotizaciones registradas")
+public void existen_cotizaciones_registradas() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("el usuario hace clic en el boton de exportar")
+public void el_usuario_hace_clic_en_el_boton_de_exportar() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("el sistema descarga el archivo Excel con la informacion de cotizaciones")
+public void el_sistema_descarga_el_archivo_excel_con_la_informacion_de_cotizaciones() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+]]></error>
+    <system-out><![CDATA[
+@TestOk @Cotizacion020
+Scenario: Exportar cotizaciones a Excel                                        # src/test/resources/feature/Cotizacion/registrarcotizacion.feature:137
+✅ Usuario ya autenticado en SIGES.
+  Given que el usuario inicia sesion correctamente en SIGES                    # stepDefinition.cotizacion.CotizacionStepDefinition.usuarioIniciaSesion()
+✅ Centro seleccionado: CA PRINCIPAL
+  And selecciona el centro "CA PRINCIPAL"                                      # stepDefinition.cotizacion.CotizacionStepDefinition.seleccionarCentro(java.lang.String)
+✅ Accedió al módulo Cotización.
+  And accede al modulo de Cotizacion                                           # stepDefinition.cotizacion.CotizacionStepDefinition.accederModuloCotizacion()
+  Given existen cotizaciones registradas
+  When el usuario hace clic en el boton de exportar
+  Then el sistema descarga el archivo Excel con la informacion de cotizaciones
+]]></system-out>
+  </testcase>
+  <testcase name="Iniciar sesión y seleccionar centro por defecto" classname="Login SIGES y selección de centro" time="1.936">
+    <system-out><![CDATA[
+@Login @Id0001 @TestOk
+Scenario: Iniciar sesión y seleccionar centro por defecto # src/test/resources/feature/Login/Login.feature:9
+  Given que el usuario abre la aplicación de Siges        # stepDefinition.LoginStepDefinition.abrirAplicacion()
+  When ingresa las credenciales válidas                   # stepDefinition.LoginStepDefinition.ingresaCredenciales()
+  Then debe ver la pantalla de confirmación de login      # stepDefinition.LoginStepDefinition.verificarPantallaConfirmacion()
+  And selecciona el centro "CA PRINCIPAL" y acepta        # stepDefinition.LoginStepDefinition.seleccionarCentroYAceptar(java.lang.String)
+  And cierro el navegador                                 # stepDefinition.LoginStepDefinition.cerrarNavegador()
+]]></system-out>
+  </testcase>
+  <testcase name="Intentar iniciar sesión con credenciales inválidas #1" classname="Login inválido en SIGES" time="7.058">
+    <system-out><![CDATA[
+@Login @Invalid @Id0002
+Scenario Outline: Intentar iniciar sesión con credenciales inválidas                                                      # src/test/resources/feature/Login/LoginInvalido.feature:17
+  Given que el usuario abre la aplicación de Siges                                                                        # stepDefinition.LoginStepDefinition.abrirAplicacion()
+  When ingresa el correo "usuario_invalido" y la contraseña "calidad"                                                     # stepDefinition.login.LoginInvalidoStepDefinition.ingresarCredencialesInvalidas(java.lang.String,java.lang.String)
+  And hace clic en el botón Iniciar                                                                                       # stepDefinition.login.LoginInvalidoStepDefinition.clicEnIniciar()
+⚠️ Reintentando debido a StaleElementReferenceException (intento 1)
+Esperado: El campo Correo electrónico no es una dirección de correo electrónico válida.
+Real: El campo Correo electrónico no es una dirección de correo electrónico válida. El campo Contraseña es obligatorio.
+  Then debe mostrarse el mensaje de error "El campo Correo electrónico no es una dirección de correo electrónico válida." # stepDefinition.login.LoginInvalidoStepDefinition.validarMensajeError(java.lang.String)
+]]></system-out>
+    <system-err><![CDATA[nov. 06, 2025 1:24:50 A. M. org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+ADVERTENCIA: Unable to find CDP implementation matching 141
+nov. 06, 2025 1:24:50 A. M. org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+ADVERTENCIA: Unable to find version of CDP to use for 141.0.7390.123. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.23.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+  </testcase>
+  <testcase name="Intentar iniciar sesión con credenciales inválidas #2" classname="Login inválido en SIGES" time="1.726">
+    <system-out><![CDATA[
+@Login @Invalid @Id0002
+Scenario Outline: Intentar iniciar sesión con credenciales inválidas            # src/test/resources/feature/Login/LoginInvalido.feature:18
+  Given que el usuario abre la aplicación de Siges                              # stepDefinition.LoginStepDefinition.abrirAplicacion()
+  When ingresa el correo "admin@plazafer.com" y la contraseña ""                # stepDefinition.login.LoginInvalidoStepDefinition.ingresarCredencialesInvalidas(java.lang.String,java.lang.String)
+  And hace clic en el botón Iniciar                                             # stepDefinition.login.LoginInvalidoStepDefinition.clicEnIniciar()
+⚠️ Reintentando debido a StaleElementReferenceException (intento 1)
+Esperado: El campo Contraseña es obligatorio.
+Real: El campo Contraseña es obligatorio.
+  Then debe mostrarse el mensaje de error "El campo Contraseña es obligatorio." # stepDefinition.login.LoginInvalidoStepDefinition.validarMensajeError(java.lang.String)
+]]></system-out>
+  </testcase>
+  <testcase name="Intentar iniciar sesión con credenciales inválidas #3" classname="Login inválido en SIGES" time="1.425">
+    <system-out><![CDATA[
+@Login @Invalid @Id0002
+Scenario Outline: Intentar iniciar sesión con credenciales inválidas                    # src/test/resources/feature/Login/LoginInvalido.feature:19
+  Given que el usuario abre la aplicación de Siges                                      # stepDefinition.LoginStepDefinition.abrirAplicacion()
+  When ingresa el correo "" y la contraseña "calidad"                                   # stepDefinition.login.LoginInvalidoStepDefinition.ingresarCredencialesInvalidas(java.lang.String,java.lang.String)
+  And hace clic en el botón Iniciar                                                     # stepDefinition.login.LoginInvalidoStepDefinition.clicEnIniciar()
+Esperado: El campo Correo electrónico es obligatorio.
+Real: El campo Correo electrónico es obligatorio. El campo Contraseña es obligatorio.
+  Then debe mostrarse el mensaje de error "El campo Correo electrónico es obligatorio." # stepDefinition.login.LoginInvalidoStepDefinition.validarMensajeError(java.lang.String)
+]]></system-out>
+  </testcase>
+</testsuite>

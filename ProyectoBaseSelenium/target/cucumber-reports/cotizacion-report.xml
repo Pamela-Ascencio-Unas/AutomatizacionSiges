@@ -1,0 +1,375 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="300.946" tests="24" skipped="0" failures="20" errors="0">
+<testcase classname="Registro y gestión de cotizaciones en SIGES" name="Crear una nueva cotización sin agregar productos" time="43.795">
+<failure type="org.openqa.selenium.TimeoutException" message="Expected condition failed: waiting for element to be clickable: By.xpath: //span[normalize-space()='Cotización'] (tried for 40 second(s) with 500 milliseconds interval)
+Build info: version: '4.23.0', revision: '4df0a231af'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 141.0.7390.123, chrome: {chromedriverVersion: 141.0.7390.122 (b477534e7e1..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61706}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61706/devtoo..., se:cdpVersion: 141.0.7390.123, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: b4aec3889e271d13b4f24464677e4e9c">
+<![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: By.xpath: //span[normalize-space()='Cotización'] (tried for 40 second(s) with 500 milliseconds interval)
+Build info: version: '4.23.0', revision: '4df0a231af'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 141.0.7390.123, chrome: {chromedriverVersion: 141.0.7390.122 (b477534e7e1..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61706}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61706/devtoo..., se:cdpVersion: 141.0.7390.123, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: b4aec3889e271d13b4f24464677e4e9c
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at page.CotizacionPage.irAModuloCotizacion(CotizacionPage.java:21)
+	at stepDefinition.cotizacion.CotizacionStepDefinition.accederModuloCotizacion(CotizacionStepDefinition.java:32)
+	at ✽.accede al modulo de Cotizacion(file:///E:/CALIDAD/ProyectoBaseSelenium/src/test/resources/feature/Cotizacion/registrarcotizacion.feature:9)
+]]>
+</failure>
+<system-out><![CDATA[
+Given que el usuario inicia sesion correctamente en SIGES...................passed
+And selecciona el centro "CA PRINCIPAL".....................................passed
+And accede al modulo de Cotizacion..........................................failed
+When el usuario hace clic en "Nueva Cotización".............................skipped
+And deja el carrito vacio...................................................skipped
+And el usuario hace clic en "Guardar".......................................skipped
+Then el sistema muestra mensaje de error "Es necesario seleccionar al menos un producto.".skipped
+]]></system-out>
+</testcase>
+<testcase classname="Registro y gestión de cotizaciones en SIGES" name="Crear cotización sin fecha de vencimiento" time="40.053">
+<failure type="org.openqa.selenium.TimeoutException" message="Expected condition failed: waiting for element to be clickable: By.xpath: //span[normalize-space()='Cotización'] (tried for 40 second(s) with 500 milliseconds interval)
+Build info: version: '4.23.0', revision: '4df0a231af'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 141.0.7390.123, chrome: {chromedriverVersion: 141.0.7390.122 (b477534e7e1..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61706}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61706/devtoo..., se:cdpVersion: 141.0.7390.123, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: b4aec3889e271d13b4f24464677e4e9c">
+<![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: By.xpath: //span[normalize-space()='Cotización'] (tried for 40 second(s) with 500 milliseconds interval)
+Build info: version: '4.23.0', revision: '4df0a231af'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 141.0.7390.123, chrome: {chromedriverVersion: 141.0.7390.122 (b477534e7e1..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61706}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61706/devtoo..., se:cdpVersion: 141.0.7390.123, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: b4aec3889e271d13b4f24464677e4e9c
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at page.CotizacionPage.irAModuloCotizacion(CotizacionPage.java:21)
+	at stepDefinition.cotizacion.CotizacionStepDefinition.accederModuloCotizacion(CotizacionStepDefinition.java:32)
+	at ✽.accede al modulo de Cotizacion(file:///E:/CALIDAD/ProyectoBaseSelenium/src/test/resources/feature/Cotizacion/registrarcotizacion.feature:9)
+]]>
+</failure>
+<system-out><![CDATA[
+Given que el usuario inicia sesion correctamente en SIGES...................passed
+And selecciona el centro "CA PRINCIPAL".....................................passed
+And accede al modulo de Cotizacion..........................................failed
+When el usuario hace clic en "Nueva Cotización".............................skipped
+And selecciona un producto valido como "5705 | BOTON DE ACCIONAMIENTO LATERAL CUAD. BREMEN NSAF".skipped
+And deja la fecha de vencimiento vacia......................................skipped
+And el usuario hace clic en "Guardar".......................................skipped
+Then el sistema muestra mensaje de error "Es necesario ingresar la fecha de cotización.".skipped
+]]></system-out>
+</testcase>
+<testcase classname="Registro y gestión de cotizaciones en SIGES" name="Crear cotización sin cliente" time="40.491">
+<failure type="org.openqa.selenium.TimeoutException" message="Expected condition failed: waiting for element to be clickable: By.xpath: //span[normalize-space()='Cotización'] (tried for 40 second(s) with 500 milliseconds interval)
+Build info: version: '4.23.0', revision: '4df0a231af'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 141.0.7390.123, chrome: {chromedriverVersion: 141.0.7390.122 (b477534e7e1..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61706}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61706/devtoo..., se:cdpVersion: 141.0.7390.123, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: b4aec3889e271d13b4f24464677e4e9c">
+<![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: By.xpath: //span[normalize-space()='Cotización'] (tried for 40 second(s) with 500 milliseconds interval)
+Build info: version: '4.23.0', revision: '4df0a231af'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 141.0.7390.123, chrome: {chromedriverVersion: 141.0.7390.122 (b477534e7e1..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61706}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61706/devtoo..., se:cdpVersion: 141.0.7390.123, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: b4aec3889e271d13b4f24464677e4e9c
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at page.CotizacionPage.irAModuloCotizacion(CotizacionPage.java:21)
+	at stepDefinition.cotizacion.CotizacionStepDefinition.accederModuloCotizacion(CotizacionStepDefinition.java:32)
+	at ✽.accede al modulo de Cotizacion(file:///E:/CALIDAD/ProyectoBaseSelenium/src/test/resources/feature/Cotizacion/registrarcotizacion.feature:9)
+]]>
+</failure>
+<system-out><![CDATA[
+Given que el usuario inicia sesion correctamente en SIGES...................passed
+And selecciona el centro "CA PRINCIPAL".....................................passed
+And accede al modulo de Cotizacion..........................................failed
+When el usuario hace clic en "Nueva Cotización".............................skipped
+And selecciona un producto valido como "5705 | BOTON DE ACCIONAMIENTO LATERAL CUAD. BREMEN NSAF".skipped
+And no selecciona cliente...................................................skipped
+And llena la fecha de vencimiento "05/11/2025"..............................skipped
+And el usuario hace clic en "Guardar".......................................skipped
+Then el sistema muestra mensaje de error "Es necesario ingresar un cliente válido.".skipped
+]]></system-out>
+</testcase>
+<testcase classname="Registro y gestión de cotizaciones en SIGES" name="Crear cotización con importe total igual a 0" time="40.088">
+<failure type="org.openqa.selenium.TimeoutException" message="Expected condition failed: waiting for element to be clickable: By.xpath: //span[normalize-space()='Cotización'] (tried for 40 second(s) with 500 milliseconds interval)
+Build info: version: '4.23.0', revision: '4df0a231af'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 141.0.7390.123, chrome: {chromedriverVersion: 141.0.7390.122 (b477534e7e1..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61706}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61706/devtoo..., se:cdpVersion: 141.0.7390.123, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: b4aec3889e271d13b4f24464677e4e9c">
+<![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: By.xpath: //span[normalize-space()='Cotización'] (tried for 40 second(s) with 500 milliseconds interval)
+Build info: version: '4.23.0', revision: '4df0a231af'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 141.0.7390.123, chrome: {chromedriverVersion: 141.0.7390.122 (b477534e7e1..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61706}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61706/devtoo..., se:cdpVersion: 141.0.7390.123, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: b4aec3889e271d13b4f24464677e4e9c
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at page.CotizacionPage.irAModuloCotizacion(CotizacionPage.java:21)
+	at stepDefinition.cotizacion.CotizacionStepDefinition.accederModuloCotizacion(CotizacionStepDefinition.java:32)
+	at ✽.accede al modulo de Cotizacion(file:///E:/CALIDAD/ProyectoBaseSelenium/src/test/resources/feature/Cotizacion/registrarcotizacion.feature:9)
+]]>
+</failure>
+<system-out><![CDATA[
+Given que el usuario inicia sesion correctamente en SIGES...................passed
+And selecciona el centro "CA PRINCIPAL".....................................passed
+And accede al modulo de Cotizacion..........................................failed
+When el usuario hace clic en "Nueva Cotización".............................skipped
+And selecciona producto "5868 | CANDADO CUERPO DE HIERRO 30 MM COLOR LATON TRUPER" con cantidad 0.skipped
+And llena la fecha de vencimiento "05/11/2025"..............................skipped
+And el usuario hace clic en "Guardar".......................................skipped
+Then el sistema muestra mensaje de error "El importe total debe ser mayor a 0.00.".skipped
+]]></system-out>
+</testcase>
+<testcase classname="Registro y gestión de cotizaciones en SIGES" name="Crear cotización válida con un producto y cliente" time="71.479">
+<failure type="org.openqa.selenium.TimeoutException" message="Expected condition failed: waiting for element to be clickable: By.id: cantidad-0 (tried for 40 second(s) with 500 milliseconds interval)
+Build info: version: '4.23.0', revision: '4df0a231af'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 141.0.7390.123, chrome: {chromedriverVersion: 141.0.7390.122 (b477534e7e1..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61706}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61706/devtoo..., se:cdpVersion: 141.0.7390.123, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: b4aec3889e271d13b4f24464677e4e9c">
+<![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: By.id: cantidad-0 (tried for 40 second(s) with 500 milliseconds interval)
+Build info: version: '4.23.0', revision: '4df0a231af'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 141.0.7390.123, chrome: {chromedriverVersion: 141.0.7390.122 (b477534e7e1..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61706}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61706/devtoo..., se:cdpVersion: 141.0.7390.123, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: b4aec3889e271d13b4f24464677e4e9c
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at page.CotizacionPage.seleccionarProductoPorConcepto(CotizacionPage.java:68)
+	at stepDefinition.cotizacion.CotizacionStepDefinition.seleccionarProductoConCantidad(CotizacionStepDefinition.java:87)
+	at ✽.selecciona producto "1083037501 | LATEX ALMENDRA 1 GL FAST" con cantidad 2(file:///E:/CALIDAD/ProyectoBaseSelenium/src/test/resources/feature/Cotizacion/registrarcotizacion.feature:47)
+]]>
+</failure>
+<system-out><![CDATA[
+Given que el usuario inicia sesion correctamente en SIGES...................passed
+And selecciona el centro "CA PRINCIPAL".....................................passed
+And accede al modulo de Cotizacion..........................................passed
+When el usuario hace clic en "Nueva Cotización".............................passed
+And selecciona cliente "000000000"..........................................passed
+And selecciona producto "1083037501 | LATEX ALMENDRA 1 GL FAST" con cantidad 2.failed
+And llena la fecha de vencimiento "05/11/2025"..............................skipped
+And el usuario hace clic en "Guardar".......................................skipped
+Then el sistema muestra mensaje "Cotización registrada exitosamente.".......skipped
+]]></system-out>
+</testcase>
+<testcase classname="Registro y gestión de cotizaciones en SIGES" name="Verificar que la cotización creada se muestre en la bandeja" time="1.17">
+<failure/>
+<system-out><![CDATA[
+Given que el usuario inicia sesion correctamente en SIGES...................passed
+And selecciona el centro "CA PRINCIPAL".....................................passed
+And accede al modulo de Cotizacion..........................................passed
+Given existe una cotización registrada......................................undefined
+When el usuario regresa a la bandeja de cotizaciones........................skipped
+Then la cotizacion se muestra en la lista con estado "Confirmado"...........skipped
+]]></system-out>
+</testcase>
+<testcase classname="Registro y gestión de cotizaciones en SIGES" name="Buscar cotización por cliente" time="1.14">
+<failure/>
+<system-out><![CDATA[
+Given que el usuario inicia sesion correctamente en SIGES...................passed
+And selecciona el centro "CA PRINCIPAL".....................................passed
+And accede al modulo de Cotizacion..........................................passed
+Given existen varias cotizaciones registradas...............................undefined
+When el usuario ingresa el nombre del cliente en el campo "Buscar"..........skipped
+Then el sistema muestra solo las cotizaciones del cliente indicado..........skipped
+]]></system-out>
+</testcase>
+<testcase classname="Registro y gestión de cotizaciones en SIGES" name="Filtrar cotizaciones por rango de fechas" time="1.2">
+<failure/>
+<system-out><![CDATA[
+Given que el usuario inicia sesion correctamente en SIGES...................passed
+And selecciona el centro "CA PRINCIPAL".....................................passed
+And accede al modulo de Cotizacion..........................................passed
+Given existen cotizaciones registradas en distintas fechas..................undefined
+When el usuario selecciona rango del "01/11/2025" al "05/11/2025"...........skipped
+Then el sistema muestra solo las cotizaciones dentro del rango..............skipped
+]]></system-out>
+</testcase>
+<testcase classname="Registro y gestión de cotizaciones en SIGES" name="Editar una cotización existente" time="1.178">
+<failure/>
+<system-out><![CDATA[
+Given que el usuario inicia sesion correctamente en SIGES...................passed
+And selecciona el centro "CA PRINCIPAL".....................................passed
+And accede al modulo de Cotizacion..........................................passed
+Given el usuario visualiza la bandeja de cotizaciones.......................undefined
+When el usuario hace clic en "Editar".......................................skipped
+And modifica la cantidad de un producto.....................................skipped
+And el usuario hace clic en "Guardar".......................................skipped
+Then el sistema muestra mensaje "La operación se realizó con éxito."........skipped
+]]></system-out>
+</testcase>
+<testcase classname="Registro y gestión de cotizaciones en SIGES" name="Eliminar una cotización existente" time="1.17">
+<failure/>
+<system-out><![CDATA[
+Given que el usuario inicia sesion correctamente en SIGES...................passed
+And selecciona el centro "CA PRINCIPAL".....................................passed
+And accede al modulo de Cotizacion..........................................passed
+Given el usuario visualiza la bandeja de cotizaciones.......................undefined
+When el usuario hace clic en "Eliminar".....................................skipped
+Then el sistema solicita confirmacion y elimina el registro.................skipped
+]]></system-out>
+</testcase>
+<testcase classname="Registro y gestión de cotizaciones en SIGES" name="Intentar eliminar una cotización inexistente" time="1.19">
+<failure/>
+<system-out><![CDATA[
+Given que el usuario inicia sesion correctamente en SIGES...................passed
+And selecciona el centro "CA PRINCIPAL".....................................passed
+And accede al modulo de Cotizacion..........................................passed
+When el usuario intenta eliminar un registro no disponible..................undefined
+Then el sistema muestra mensaje "No se encontró la cotización.".............skipped
+]]></system-out>
+</testcase>
+<testcase classname="Registro y gestión de cotizaciones en SIGES" name="Crear cotización con varios productos" time="2.249">
+<failure/>
+<system-out><![CDATA[
+Given que el usuario inicia sesion correctamente en SIGES...................passed
+And selecciona el centro "CA PRINCIPAL".....................................passed
+And accede al modulo de Cotizacion..........................................passed
+When el usuario hace clic en "Nueva Cotización".............................passed
+And agrega tres productos validos...........................................undefined
+And llena los campos obligatorios...........................................skipped
+And el usuario hace clic en "Guardar".......................................skipped
+Then el sistema registra la cotizacion con el importe total correcto........skipped
+]]></system-out>
+</testcase>
+<testcase classname="Registro y gestión de cotizaciones en SIGES" name="Crear cotización sin seleccionar alias" time="0.341">
+<failure/>
+<system-out><![CDATA[
+Given que el usuario inicia sesion correctamente en SIGES...................passed
+And selecciona el centro "CA PRINCIPAL".....................................passed
+And accede al modulo de Cotizacion..........................................passed
+When el usuario crea una cotización sin ingresar alias......................undefined
+And selecciona un producto valido como "1083037501 | LATEX ALMENDRA 1 GL FAST".skipped
+And llena la fecha de vencimiento "05/11/2025"..............................skipped
+Then el sistema permite continuar y registra la cotización correctamente....skipped
+]]></system-out>
+</testcase>
+<testcase classname="Registro y gestión de cotizaciones en SIGES" name="Verificar que el monto total se actualiza al cambiar cantidades" time="0.078">
+<failure/>
+<system-out><![CDATA[
+Given que el usuario inicia sesion correctamente en SIGES...................passed
+And selecciona el centro "CA PRINCIPAL".....................................passed
+And accede al modulo de Cotizacion..........................................passed
+When el usuario cambia la cantidad del producto "VT03004 | INTERRUPTOR DOBLE 2/S PLATA VETO" de 1 a 3 unidades.undefined
+Then el sistema recalcula automaticamente el importe total..................skipped
+]]></system-out>
+</testcase>
+<testcase classname="Registro y gestión de cotizaciones en SIGES" name="Intentar guardar cotización con producto sin stock" time="0.085">
+<failure/>
+<system-out><![CDATA[
+Given que el usuario inicia sesion correctamente en SIGES...................passed
+And selecciona el centro "CA PRINCIPAL".....................................passed
+And accede al modulo de Cotizacion..........................................passed
+When el usuario selecciona un producto sin stock disponible como "9900400337 | LATEX BEIGE (4L) INTERPAINTS".undefined
+Then el sistema muestra mensaje de error "No hay stock suficiente para este producto.".skipped
+]]></system-out>
+</testcase>
+<testcase classname="Registro y gestión de cotizaciones en SIGES" name="Verificar cotización con y sin IGV" time="0.079">
+<failure/>
+<system-out><![CDATA[
+Given que el usuario inicia sesion correctamente en SIGES...................passed
+And selecciona el centro "CA PRINCIPAL".....................................passed
+And accede al modulo de Cotizacion..........................................passed
+When el usuario marca la opcion "Cotización con IGV"........................undefined
+Then el sistema recalcula el total incluyendo IGV...........................skipped
+]]></system-out>
+</testcase>
+<testcase classname="Registro y gestión de cotizaciones en SIGES" name="Validar formato de fecha incorrecto" time="0.074">
+<failure/>
+<system-out><![CDATA[
+Given que el usuario inicia sesion correctamente en SIGES...................passed
+And selecciona el centro "CA PRINCIPAL".....................................passed
+And accede al modulo de Cotizacion..........................................passed
+When el usuario ingresa una fecha invalida "32/13/2025".....................undefined
+Then el sistema muestra mensaje de error "Formato de fecha incorrecto.".....skipped
+]]></system-out>
+</testcase>
+<testcase classname="Registro y gestión de cotizaciones en SIGES" name="Cancelar registro de cotización" time="40.204">
+<failure type="org.openqa.selenium.TimeoutException" message="Expected condition failed: waiting for element to be clickable: By.xpath: //button[contains(.,'CERRAR')] (tried for 40 second(s) with 500 milliseconds interval)
+Build info: version: '4.23.0', revision: '4df0a231af'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 141.0.7390.123, chrome: {chromedriverVersion: 141.0.7390.122 (b477534e7e1..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61706}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61706/devtoo..., se:cdpVersion: 141.0.7390.123, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: b4aec3889e271d13b4f24464677e4e9c">
+<![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: By.xpath: //button[contains(.,'CERRAR')] (tried for 40 second(s) with 500 milliseconds interval)
+Build info: version: '4.23.0', revision: '4df0a231af'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 141.0.7390.123, chrome: {chromedriverVersion: 141.0.7390.122 (b477534e7e1..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61706}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61706/devtoo..., se:cdpVersion: 141.0.7390.123, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: b4aec3889e271d13b4f24464677e4e9c
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at page.CotizacionPage.cerrarCotizacion(CotizacionPage.java:105)
+	at stepDefinition.cotizacion.CotizacionStepDefinition.usuarioHaceClic(CotizacionStepDefinition.java:43)
+	at ✽.el usuario hace clic en "Cerrar"(file:///E:/CALIDAD/ProyectoBaseSelenium/src/test/resources/feature/Cotizacion/registrarcotizacion.feature:127)
+]]>
+</failure>
+<system-out><![CDATA[
+Given que el usuario inicia sesion correctamente en SIGES...................passed
+And selecciona el centro "CA PRINCIPAL".....................................passed
+And accede al modulo de Cotizacion..........................................passed
+When el usuario hace clic en "Nueva Cotización".............................passed
+And el usuario hace clic en "Cerrar"........................................failed
+Then el sistema regresa a la bandeja sin guardar cambios....................skipped
+]]></system-out>
+</testcase>
+<testcase classname="Registro y gestión de cotizaciones en SIGES" name="Verificar persistencia tras refrescar página" time="1.145">
+<failure/>
+<system-out><![CDATA[
+Given que el usuario inicia sesion correctamente en SIGES...................passed
+And selecciona el centro "CA PRINCIPAL".....................................passed
+And accede al modulo de Cotizacion..........................................passed
+Given el usuario tiene cotizaciones registradas.............................undefined
+When refresca la bandeja....................................................skipped
+Then las cotizaciones siguen visibles.......................................skipped
+]]></system-out>
+</testcase>
+<testcase classname="Registro y gestión de cotizaciones en SIGES" name="Exportar cotizaciones a Excel" time="1.107">
+<failure/>
+<system-out><![CDATA[
+Given que el usuario inicia sesion correctamente en SIGES...................passed
+And selecciona el centro "CA PRINCIPAL".....................................passed
+And accede al modulo de Cotizacion..........................................passed
+Given existen cotizaciones registradas......................................undefined
+When el usuario hace clic en el boton de exportar...........................skipped
+Then el sistema descarga el archivo Excel con la informacion de cotizaciones.skipped
+]]></system-out>
+</testcase>
+<testcase classname="Login SIGES y selección de centro" name="Iniciar sesión y seleccionar centro por defecto" time="1.925">
+<system-out><![CDATA[
+Given que el usuario abre la aplicación de Siges............................passed
+When ingresa las credenciales válidas.......................................passed
+Then debe ver la pantalla de confirmación de login..........................passed
+And selecciona el centro "CA PRINCIPAL" y acepta............................passed
+And cierro el navegador.....................................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Login inválido en SIGES" name="Intentar iniciar sesión con credenciales inválidas - #1.1" time="7.053">
+<system-out><![CDATA[
+Given que el usuario abre la aplicación de Siges............................passed
+When ingresa el correo "usuario_invalido" y la contraseña "calidad".........passed
+And hace clic en el botón Iniciar...........................................passed
+Then debe mostrarse el mensaje de error "El campo Correo electrónico no es una dirección de correo electrónico válida.".passed
+]]></system-out>
+</testcase>
+<testcase classname="Login inválido en SIGES" name="Intentar iniciar sesión con credenciales inválidas - #1.2" time="1.726">
+<system-out><![CDATA[
+Given que el usuario abre la aplicación de Siges............................passed
+When ingresa el correo "admin@plazafer.com" y la contraseña ""..............passed
+And hace clic en el botón Iniciar...........................................passed
+Then debe mostrarse el mensaje de error "El campo Contraseña es obligatorio.".passed
+]]></system-out>
+</testcase>
+<testcase classname="Login inválido en SIGES" name="Intentar iniciar sesión con credenciales inválidas - #1.3" time="1.421">
+<system-out><![CDATA[
+Given que el usuario abre la aplicación de Siges............................passed
+When ingresa el correo "" y la contraseña "calidad".........................passed
+And hace clic en el botón Iniciar...........................................passed
+Then debe mostrarse el mensaje de error "El campo Correo electrónico es obligatorio.".passed
+]]></system-out>
+</testcase>
+</testsuite>

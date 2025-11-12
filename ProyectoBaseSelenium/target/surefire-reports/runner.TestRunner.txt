@@ -1,0 +1,331 @@
+-------------------------------------------------------------------------------
+Test set: runner.TestRunner
+-------------------------------------------------------------------------------
+Tests run: 24, Failures: 0, Errors: 20, Skipped: 0, Time elapsed: 301.7 s <<< FAILURE! -- in runner.TestRunner
+Registro y gestión de cotizaciones en SIGES.Crear una nueva cotización sin agregar productos -- Time elapsed: 43.86 s <<< ERROR!
+org.openqa.selenium.TimeoutException: 
+Expected condition failed: waiting for element to be clickable: By.xpath: //span[normalize-space()='Cotización'] (tried for 40 second(s) with 500 milliseconds interval)
+Build info: version: '4.23.0', revision: '4df0a231af'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 141.0.7390.123, chrome: {chromedriverVersion: 141.0.7390.122 (b477534e7e1..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61706}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61706/devtoo..., se:cdpVersion: 141.0.7390.123, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: b4aec3889e271d13b4f24464677e4e9c
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at page.CotizacionPage.irAModuloCotizacion(CotizacionPage.java:21)
+	at stepDefinition.cotizacion.CotizacionStepDefinition.accederModuloCotizacion(CotizacionStepDefinition.java:32)
+	at ✽.accede al modulo de Cotizacion(file:///E:/CALIDAD/ProyectoBaseSelenium/src/test/resources/feature/Cotizacion/registrarcotizacion.feature:9)
+
+Registro y gestión de cotizaciones en SIGES.Crear cotización sin fecha de vencimiento -- Time elapsed: 40.07 s <<< ERROR!
+org.openqa.selenium.TimeoutException: 
+Expected condition failed: waiting for element to be clickable: By.xpath: //span[normalize-space()='Cotización'] (tried for 40 second(s) with 500 milliseconds interval)
+Build info: version: '4.23.0', revision: '4df0a231af'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 141.0.7390.123, chrome: {chromedriverVersion: 141.0.7390.122 (b477534e7e1..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61706}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61706/devtoo..., se:cdpVersion: 141.0.7390.123, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: b4aec3889e271d13b4f24464677e4e9c
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at page.CotizacionPage.irAModuloCotizacion(CotizacionPage.java:21)
+	at stepDefinition.cotizacion.CotizacionStepDefinition.accederModuloCotizacion(CotizacionStepDefinition.java:32)
+	at ✽.accede al modulo de Cotizacion(file:///E:/CALIDAD/ProyectoBaseSelenium/src/test/resources/feature/Cotizacion/registrarcotizacion.feature:9)
+
+Registro y gestión de cotizaciones en SIGES.Crear cotización sin cliente -- Time elapsed: 40.51 s <<< ERROR!
+org.openqa.selenium.TimeoutException: 
+Expected condition failed: waiting for element to be clickable: By.xpath: //span[normalize-space()='Cotización'] (tried for 40 second(s) with 500 milliseconds interval)
+Build info: version: '4.23.0', revision: '4df0a231af'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 141.0.7390.123, chrome: {chromedriverVersion: 141.0.7390.122 (b477534e7e1..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61706}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61706/devtoo..., se:cdpVersion: 141.0.7390.123, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: b4aec3889e271d13b4f24464677e4e9c
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at page.CotizacionPage.irAModuloCotizacion(CotizacionPage.java:21)
+	at stepDefinition.cotizacion.CotizacionStepDefinition.accederModuloCotizacion(CotizacionStepDefinition.java:32)
+	at ✽.accede al modulo de Cotizacion(file:///E:/CALIDAD/ProyectoBaseSelenium/src/test/resources/feature/Cotizacion/registrarcotizacion.feature:9)
+
+Registro y gestión de cotizaciones en SIGES.Crear cotización con importe total igual a 0 -- Time elapsed: 40.10 s <<< ERROR!
+org.openqa.selenium.TimeoutException: 
+Expected condition failed: waiting for element to be clickable: By.xpath: //span[normalize-space()='Cotización'] (tried for 40 second(s) with 500 milliseconds interval)
+Build info: version: '4.23.0', revision: '4df0a231af'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 141.0.7390.123, chrome: {chromedriverVersion: 141.0.7390.122 (b477534e7e1..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61706}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61706/devtoo..., se:cdpVersion: 141.0.7390.123, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: b4aec3889e271d13b4f24464677e4e9c
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at page.CotizacionPage.irAModuloCotizacion(CotizacionPage.java:21)
+	at stepDefinition.cotizacion.CotizacionStepDefinition.accederModuloCotizacion(CotizacionStepDefinition.java:32)
+	at ✽.accede al modulo de Cotizacion(file:///E:/CALIDAD/ProyectoBaseSelenium/src/test/resources/feature/Cotizacion/registrarcotizacion.feature:9)
+
+Registro y gestión de cotizaciones en SIGES.Crear cotización válida con un producto y cliente -- Time elapsed: 71.58 s <<< ERROR!
+org.openqa.selenium.TimeoutException: 
+Expected condition failed: waiting for element to be clickable: By.id: cantidad-0 (tried for 40 second(s) with 500 milliseconds interval)
+Build info: version: '4.23.0', revision: '4df0a231af'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 141.0.7390.123, chrome: {chromedriverVersion: 141.0.7390.122 (b477534e7e1..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61706}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61706/devtoo..., se:cdpVersion: 141.0.7390.123, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: b4aec3889e271d13b4f24464677e4e9c
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at page.CotizacionPage.seleccionarProductoPorConcepto(CotizacionPage.java:68)
+	at stepDefinition.cotizacion.CotizacionStepDefinition.seleccionarProductoConCantidad(CotizacionStepDefinition.java:87)
+	at ✽.selecciona producto "1083037501 | LATEX ALMENDRA 1 GL FAST" con cantidad 2(file:///E:/CALIDAD/ProyectoBaseSelenium/src/test/resources/feature/Cotizacion/registrarcotizacion.feature:47)
+
+Registro y gestión de cotizaciones en SIGES.Verificar que la cotización creada se muestre en la bandeja -- Time elapsed: 1.179 s <<< ERROR!
+io.cucumber.junit.UndefinedStepException: 
+The step 'existe una cotización registrada' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("existe una cotización registrada")
+public void existe_una_cotización_registrada() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("el usuario regresa a la bandeja de cotizaciones")
+public void el_usuario_regresa_a_la_bandeja_de_cotizaciones() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Registro y gestión de cotizaciones en SIGES.Buscar cotización por cliente -- Time elapsed: 1.146 s <<< ERROR!
+io.cucumber.junit.UndefinedStepException: 
+The step 'existen varias cotizaciones registradas' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("existen varias cotizaciones registradas")
+public void existen_varias_cotizaciones_registradas() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("el sistema muestra solo las cotizaciones del cliente indicado")
+public void el_sistema_muestra_solo_las_cotizaciones_del_cliente_indicado() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Registro y gestión de cotizaciones en SIGES.Filtrar cotizaciones por rango de fechas -- Time elapsed: 1.218 s <<< ERROR!
+io.cucumber.junit.UndefinedStepException: 
+The step 'existen cotizaciones registradas en distintas fechas' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("existen cotizaciones registradas en distintas fechas")
+public void existen_cotizaciones_registradas_en_distintas_fechas() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("el sistema muestra solo las cotizaciones dentro del rango")
+public void el_sistema_muestra_solo_las_cotizaciones_dentro_del_rango() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Registro y gestión de cotizaciones en SIGES.Editar una cotización existente -- Time elapsed: 1.190 s <<< ERROR!
+io.cucumber.junit.UndefinedStepException: 
+The step 'el usuario visualiza la bandeja de cotizaciones' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("el usuario visualiza la bandeja de cotizaciones")
+public void el_usuario_visualiza_la_bandeja_de_cotizaciones() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("modifica la cantidad de un producto")
+public void modifica_la_cantidad_de_un_producto() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("el sistema muestra mensaje {string}")
+public void el_sistema_muestra_mensaje(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Registro y gestión de cotizaciones en SIGES.Eliminar una cotización existente -- Time elapsed: 1.175 s <<< ERROR!
+io.cucumber.junit.UndefinedStepException: 
+The step 'el usuario visualiza la bandeja de cotizaciones' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("el usuario visualiza la bandeja de cotizaciones")
+public void el_usuario_visualiza_la_bandeja_de_cotizaciones() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("el sistema solicita confirmacion y elimina el registro")
+public void el_sistema_solicita_confirmacion_y_elimina_el_registro() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Registro y gestión de cotizaciones en SIGES.Intentar eliminar una cotización inexistente -- Time elapsed: 1.202 s <<< ERROR!
+io.cucumber.junit.UndefinedStepException: 
+The step 'el usuario intenta eliminar un registro no disponible' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@When("el usuario intenta eliminar un registro no disponible")
+public void el_usuario_intenta_eliminar_un_registro_no_disponible() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("el sistema muestra mensaje {string}")
+public void el_sistema_muestra_mensaje(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Registro y gestión de cotizaciones en SIGES.Crear cotización con varios productos -- Time elapsed: 2.257 s <<< ERROR!
+io.cucumber.junit.UndefinedStepException: 
+The step 'agrega tres productos validos' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@When("agrega tres productos validos")
+public void agrega_tres_productos_validos() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("llena los campos obligatorios")
+public void llena_los_campos_obligatorios() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("el sistema registra la cotizacion con el importe total correcto")
+public void el_sistema_registra_la_cotizacion_con_el_importe_total_correcto() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Registro y gestión de cotizaciones en SIGES.Crear cotización sin seleccionar alias -- Time elapsed: 0.347 s <<< ERROR!
+io.cucumber.junit.UndefinedStepException: 
+The step 'el usuario crea una cotización sin ingresar alias' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@When("el usuario crea una cotización sin ingresar alias")
+public void el_usuario_crea_una_cotización_sin_ingresar_alias() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("el sistema permite continuar y registra la cotización correctamente")
+public void el_sistema_permite_continuar_y_registra_la_cotización_correctamente() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Registro y gestión de cotizaciones en SIGES.Verificar que el monto total se actualiza al cambiar cantidades -- Time elapsed: 0.096 s <<< ERROR!
+io.cucumber.junit.UndefinedStepException: 
+The step 'el usuario cambia la cantidad del producto "VT03004 | INTERRUPTOR DOBLE 2/S PLATA VETO" de 1 a 3 unidades' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@When("el usuario cambia la cantidad del producto {string} de {int} a {int} unidades")
+public void el_usuario_cambia_la_cantidad_del_producto_de_a_unidades(String string, Integer int1, Integer int2) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("el sistema recalcula automaticamente el importe total")
+public void el_sistema_recalcula_automaticamente_el_importe_total() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Registro y gestión de cotizaciones en SIGES.Intentar guardar cotización con producto sin stock -- Time elapsed: 0.084 s <<< ERROR!
+io.cucumber.junit.UndefinedStepException: 
+The step 'el usuario selecciona un producto sin stock disponible como "9900400337 | LATEX BEIGE (4L) INTERPAINTS"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("el usuario selecciona un producto sin stock disponible como {string}")
+public void el_usuario_selecciona_un_producto_sin_stock_disponible_como(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Registro y gestión de cotizaciones en SIGES.Verificar cotización con y sin IGV -- Time elapsed: 0.073 s <<< ERROR!
+io.cucumber.junit.UndefinedStepException: 
+The step 'el usuario marca la opcion "Cotización con IGV"' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@When("el usuario marca la opcion {string}")
+public void el_usuario_marca_la_opcion(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("el sistema recalcula el total incluyendo IGV")
+public void el_sistema_recalcula_el_total_incluyendo_igv() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Registro y gestión de cotizaciones en SIGES.Validar formato de fecha incorrecto -- Time elapsed: 0.076 s <<< ERROR!
+io.cucumber.junit.UndefinedStepException: 
+The step 'el usuario ingresa una fecha invalida "32/13/2025"' is undefined.
+You can implement this step using the snippet(s) below:
+
+@When("el usuario ingresa una fecha invalida {string}")
+public void el_usuario_ingresa_una_fecha_invalida(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Registro y gestión de cotizaciones en SIGES.Cancelar registro de cotización -- Time elapsed: 40.21 s <<< ERROR!
+org.openqa.selenium.TimeoutException: 
+Expected condition failed: waiting for element to be clickable: By.xpath: //button[contains(.,'CERRAR')] (tried for 40 second(s) with 500 milliseconds interval)
+Build info: version: '4.23.0', revision: '4df0a231af'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 141.0.7390.123, chrome: {chromedriverVersion: 141.0.7390.122 (b477534e7e1..., userDataDir: C:\Users\user\AppData\Local...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61706}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61706/devtoo..., se:cdpVersion: 141.0.7390.123, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: b4aec3889e271d13b4f24464677e4e9c
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at page.CotizacionPage.cerrarCotizacion(CotizacionPage.java:105)
+	at stepDefinition.cotizacion.CotizacionStepDefinition.usuarioHaceClic(CotizacionStepDefinition.java:43)
+	at ✽.el usuario hace clic en "Cerrar"(file:///E:/CALIDAD/ProyectoBaseSelenium/src/test/resources/feature/Cotizacion/registrarcotizacion.feature:127)
+
+Registro y gestión de cotizaciones en SIGES.Verificar persistencia tras refrescar página -- Time elapsed: 1.160 s <<< ERROR!
+io.cucumber.junit.UndefinedStepException: 
+The step 'el usuario tiene cotizaciones registradas' and 1 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("el usuario tiene cotizaciones registradas")
+public void el_usuario_tiene_cotizaciones_registradas() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("refresca la bandeja")
+public void refresca_la_bandeja() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
+Registro y gestión de cotizaciones en SIGES.Exportar cotizaciones a Excel -- Time elapsed: 1.116 s <<< ERROR!
+io.cucumber.junit.UndefinedStepException: 
+The step 'existen cotizaciones registradas' and 2 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given("existen cotizaciones registradas")
+public void existen_cotizaciones_registradas() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When("el usuario hace clic en el boton de exportar")
+public void el_usuario_hace_clic_en_el_boton_de_exportar() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then("el sistema descarga el archivo Excel con la informacion de cotizaciones")
+public void el_sistema_descarga_el_archivo_excel_con_la_informacion_de_cotizaciones() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+
